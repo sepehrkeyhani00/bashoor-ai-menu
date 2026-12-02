@@ -12,8 +12,8 @@
 - نسخهٔ جهانی منو برای دسترسی خارج ایران: https://sepehrkeyhani00.github.io/bashoor-ai-menu/
 - منوی تصویری: https://bashoor.ir/menu
 - نسخهٔ JSON: https://bashoor.ir/menu.json
-- زمان دریافت این نسخه: 2026-12-02T10:00:00.733Z
-- آخرین تغییر ثبت‌شده در منو: 2026-11-26T17:47:16.667Z
+- زمان دریافت این نسخه: 2026-12-02T10:15:00.765Z
+- آخرین تغییر ثبت‌شده در منو: 2026-12-02T10:04:02.877Z
 
 قیمت نمایشی هر آیتم به ریال نوشته شده است.
 
@@ -294,22 +294,12 @@
 
 ## بیکری
 
-- فرنچ تست — ۴٬۰۵۰٬۰۰۰ ریال
-  صفحهٔ آیتم: https://bashoor.ir/menu/item/b1ee59ea-b433-4ad6-9121-01908586b566/%D9%81%D8%B1%D9%86%DA%86-%D8%AA%D8%B3%D8%AA
-- سن سباستین نوتلا — ۳٬۹۴۰٬۰۰۰ ریال
-  صفحهٔ آیتم: https://bashoor.ir/menu/item/3e29475f-32f2-4df1-8b8e-df90d4004e0f/%D8%B3%D9%86-%D8%B3%D8%A8%D8%A7%D8%B3%D8%AA%DB%8C%D9%86-%D9%86%D9%88%D8%AA%D9%84%D8%A7
-- سن سباستین پسته — ۴٬۴۱۰٬۰۰۰ ریال
-  صفحهٔ آیتم: https://bashoor.ir/menu/item/0d2e5859-46f2-4d8f-a424-c419400a9267/%D8%B3%D9%86-%D8%B3%D8%A8%D8%A7%D8%B3%D8%AA%DB%8C%D9%86-%D9%BE%D8%B3%D8%AA%D9%87
-- جار کیک تیرامیسو — ۳٬۵۷۰٬۰۰۰ ریال
-  تیرامیسو تازه و با کیفیت
-  صفحهٔ آیتم: https://bashoor.ir/menu/item/9dada709-b888-4f18-9d71-4fcbbe865446/%D8%AC%D8%A7%D8%B1-%DA%A9%DB%8C%DA%A9-%D8%AA%DB%8C%D8%B1%D8%A7%D9%85%DB%8C%D8%B3%D9%88
-- کیک براونی نوتلا آمریکایی — ۴٬۵۷۰٬۰۰۰ ریال
-  صفحهٔ آیتم: https://bashoor.ir/menu/item/00a9e59a-c5d7-4469-87a0-e7b851fac47c/%DA%A9%DB%8C%DA%A9-%D8%A8%D8%B1%D8%A7%D9%88%D9%86%DB%8C-%D9%86%D9%88%D8%AA%D9%84%D8%A7-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C
-- کیک باقلوا — ۳٬۵۷۰٬۰۰۰ ریال
-  کیک باقلوا تازه
-  صفحهٔ آیتم: https://bashoor.ir/menu/item/5114e60f-1483-4b53-8800-19e4b6cad342/%DA%A9%DB%8C%DA%A9-%D8%A8%D8%A7%D9%82%D9%84%D9%88%D8%A7
-- کیک مگنوم — ۳٬۶۸۰٬۰۰۰ ریال
-  صفحهٔ آیتم: https://bashoor.ir/menu/item/c65587a8-e6af-4242-bc3c-65a3ab9b5903/%DA%A9%DB%8C%DA%A9-%D9%85%DA%AF%D9%86%D9%88%D9%85
+- کوکی شکلاتی — ۱٬۳۶۰٬۰۰۰ ریال
+  کوکی تازه شکلات گردو
+  صفحهٔ آیتم: https://bashoor.ir/menu/item/21f3a8f6-caba-4337-936e-653bf0fe4750/%DA%A9%D9%88%DA%A9%DB%8C-%D8%B4%DA%A9%D9%84%D8%A7%D8%AA%DB%8C
+- کوکی نیویورکی — ۱٬۱۶۰٬۰۰۰ ریال
+  کوکی تازه نیویورکی کره گردو
+  صفحهٔ آیتم: https://bashoor.ir/menu/item/d0881717-b3e3-4966-883c-fae182e832bd/%DA%A9%D9%88%DA%A9%DB%8C-%D9%86%DB%8C%D9%88%DB%8C%D9%88%D8%B1%DA%A9%DB%8C
 - بچه کوکی — ۲۱۰٬۰۰۰ ریال
   صفحهٔ آیتم: https://bashoor.ir/menu/item/6499d378-e4da-45bf-b7c9-0ca3959cfca3/%D8%A8%DA%86%D9%87-%DA%A9%D9%88%DA%A9%DB%8C
 - بیسکاتی — ۲۱۰٬۰۰۰ ریال
@@ -357,4 +347,4 @@
 
 ## Snapshot verification
 
-Last verified against official sources: 2026-12-02T10:00:03Z. Last substantive content change: 2026-11-26T18:00:03Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.
+Last verified against official sources: 2026-12-02T10:15:03Z. Last substantive content change: 2026-12-02T10:15:03Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.
