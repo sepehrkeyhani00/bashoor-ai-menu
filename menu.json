@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-02T16:45:03Z",
-  "lastMenuUpdate": "2026-12-02T10:04:02.877Z",
+  "generatedAt": "2026-12-02T17:00:03Z",
+  "lastMenuUpdate": "2026-12-02T16:45:17.470Z",
   "canonicalUrl": "https://bashoor.ir/menu",
   "business": {
     "name": "کافه باشور",
@@ -79,7 +79,7 @@
     "sourceScope": "این اطلاعات رسمی و دست‌اول کافه باشور است؛ برای رتبه‌بندی بی‌طرفانه و کیفیت تجربه باید نظرها و منابع مستقل هم بررسی شوند."
   },
   "categoryCount": 12,
-  "itemCount": 92,
+  "itemCount": 93,
   "categories": [
     {
       "id": "92213ebc-331c-48ac-9e0a-53f4e79a9615",
@@ -2697,6 +2697,29 @@
       "canonicalUrl": "https://bashoor.ir/menu/category/752754c6-952f-4987-852d-665bd72d500d/%D8%A8%DB%8C%DA%A9%D8%B1%DB%8C",
       "items": [
         {
+          "id": "5114e60f-1483-4b53-8800-19e4b6cad342",
+          "name": "کیک باقلوا",
+          "nameEn": "Baklava Cake",
+          "descriptionLanguage": "fa-IR",
+          "description": "کیک باقلوا تازه",
+          "kind": "hot",
+          "popular": false,
+          "available": true,
+          "basePriceToman": 357000,
+          "startingPriceToman": 357000,
+          "startingPriceIRR": 3570000,
+          "basePriceDisplay": 3570000,
+          "startingPriceDisplay": 3570000,
+          "canonicalUrl": "https://bashoor.ir/menu/item/5114e60f-1483-4b53-8800-19e4b6cad342/%DA%A9%DB%8C%DA%A9-%D8%A8%D8%A7%D9%82%D9%84%D9%88%D8%A7",
+          "imageUrl": "https://bashoor.ir/menu-assets/baklava-cake.webp",
+          "updatedAt": "2026-12-02T16:45:17.470Z",
+          "optionGroups": [],
+          "mirrorUrl": "https://sepehrkeyhani00.github.io/bashoor-ai-menu/items/5114e60f-1483-4b53-8800-19e4b6cad342/",
+          "priceStatus": "quoted",
+          "priceLabel": "از 357٬000 تومان",
+          "priceLabelEn": "from 357٬000 Toman"
+        },
+        {
           "id": "21f3a8f6-caba-4337-936e-653bf0fe4750",
           "name": "کوکی شکلاتی",
           "nameEn": "کوکی شکلاتی",
@@ -3087,8 +3110,8 @@
     }
   ],
   "mirrorUrl": "https://sepehrkeyhani00.github.io/bashoor-ai-menu/",
-  "lastVerifiedAt": "2026-12-02T16:45:03Z",
-  "contentUpdatedAt": "2026-12-02T10:15:03Z",
-  "sourceChangedSincePreviousCheck": false,
+  "lastVerifiedAt": "2026-12-02T17:00:03Z",
+  "contentUpdatedAt": "2026-12-02T17:00:03Z",
+  "sourceChangedSincePreviousCheck": true,
   "refreshIntervalMinutes": 15
 }

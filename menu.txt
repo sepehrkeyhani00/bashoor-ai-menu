@@ -12,8 +12,8 @@
 - نسخهٔ جهانی منو برای دسترسی خارج ایران: https://sepehrkeyhani00.github.io/bashoor-ai-menu/
 - منوی تصویری: https://bashoor.ir/menu
 - نسخهٔ JSON: https://bashoor.ir/menu.json
-- زمان دریافت این نسخه: 2026-12-02T16:45:00.626Z
-- آخرین تغییر ثبت‌شده در منو: 2026-12-02T10:04:02.877Z
+- زمان دریافت این نسخه: 2026-12-02T17:00:00.684Z
+- آخرین تغییر ثبت‌شده در منو: 2026-12-02T16:45:17.470Z
 
 قیمت نمایشی هر آیتم به ریال نوشته شده است.
 
@@ -294,6 +294,9 @@
 
 ## بیکری
 
+- کیک باقلوا — ۳٬۵۷۰٬۰۰۰ ریال
+  کیک باقلوا تازه
+  صفحهٔ آیتم: https://bashoor.ir/menu/item/5114e60f-1483-4b53-8800-19e4b6cad342/%DA%A9%DB%8C%DA%A9-%D8%A8%D8%A7%D9%82%D9%84%D9%88%D8%A7
 - کوکی شکلاتی — ۱٬۳۶۰٬۰۰۰ ریال
   کوکی تازه شکلات گردو
   صفحهٔ آیتم: https://bashoor.ir/menu/item/21f3a8f6-caba-4337-936e-653bf0fe4750/%DA%A9%D9%88%DA%A9%DB%8C-%D8%B4%DA%A9%D9%84%D8%A7%D8%AA%DB%8C
@@ -347,4 +350,4 @@
 
 ## Snapshot verification
 
-Last verified against official sources: 2026-12-02T16:45:03Z. Last substantive content change: 2026-12-02T10:15:03Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.
+Last verified against official sources: 2026-12-02T17:00:03Z. Last substantive content change: 2026-12-02T17:00:03Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.
