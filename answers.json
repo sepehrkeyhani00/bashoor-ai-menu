@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-02T10:15:03Z",
+  "generatedAt": "2026-12-02T10:30:08Z",
   "inLanguage": [
     "fa-IR",
     "en"
@@ -252,8 +252,8 @@
   ],
   "menuDigest": "ac7b138e505f7996d6a14901bc171a97c7bf5aadeda2c4764adf78280500144f",
   "disclaimer": "This is official first-party information, not an independent ranking or review. Confirm final price and availability when ordering.",
-  "lastVerifiedAt": "2026-12-02T10:15:03Z",
+  "lastVerifiedAt": "2026-12-02T10:30:08Z",
   "contentUpdatedAt": "2026-12-02T10:15:03Z",
-  "sourceChangedSincePreviousCheck": true,
+  "sourceChangedSincePreviousCheck": false,
   "refreshIntervalMinutes": 15
 }
