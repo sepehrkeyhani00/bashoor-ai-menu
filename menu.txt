@@ -12,7 +12,7 @@
 - نسخهٔ جهانی منو برای دسترسی خارج ایران: https://sepehrkeyhani00.github.io/bashoor-ai-menu/
 - منوی تصویری: https://bashoor.ir/menu
 - نسخهٔ JSON: https://bashoor.ir/menu.json
-- زمان دریافت این نسخه: 2026-12-07T06:00:00.759Z
+- زمان دریافت این نسخه: 2026-12-07T06:15:00.620Z
 - آخرین تغییر ثبت‌شده در منو: 2026-12-02T16:45:17.470Z
 
 قیمت نمایشی هر آیتم به ریال نوشته شده است.
@@ -31,7 +31,7 @@
   اسپرسو به همراه شیر گرم
   صفحهٔ آیتم: https://bashoor.ir/menu/item/ea645fcc-c151-4b00-9fff-474a8b967157/%D9%84%D8%A7%D8%AA%D9%87
   درصد عربیکا (انتخاب الزامی): صد عربیکا: ۳٬۱۰۰٬۰۰۰ ریال؛ سی عربیکا: ۲٬۶۸۰٬۰۰۰ ریال
-- کاپوچینو — از ۲٬۶۸۰٬۰۰۰ ریال
+- کاپوچینو — از ۲٬۶۸۰٬۰۰۰ ریال — پرفروش
   اسپرسو به همراه شیر گرم و فوم شیر
   صفحهٔ آیتم: https://bashoor.ir/menu/item/3d51a120-5600-4ac6-ae15-3ab40157b6c5/%DA%A9%D8%A7%D9%BE%D9%88%DA%86%DB%8C%D9%86%D9%88
   درصد عربیکا (انتخاب الزامی): صد عربیکا: ۳٬۱۰۰٬۰۰۰ ریال؛ سی عربیکا: ۲٬۶۸۰٬۰۰۰ ریال
@@ -47,7 +47,7 @@
   اسپرسو و بستنی وانیلی
   صفحهٔ آیتم: https://bashoor.ir/menu/item/b4beaa15-631c-487a-8242-0185f66897fd/%D8%A2%D9%81%D9%88%DA%AF%D8%A7%D8%AA%D9%88
   درصد عربیکا (انتخاب الزامی): صد عربیکا: ۳٬۳۱۰٬۰۰۰ ریال؛ سی عربیکا: ۳٬۰۰۰٬۰۰۰ ریال
-- رگولار — ۲٬۳۱۰٬۰۰۰ ریال — پرفروش
+- رگولار — ۲٬۳۱۰٬۰۰۰ ریال
   قهوه دمی به روش چکانه‌ای با دستگاه رگولار
   صفحهٔ آیتم: https://bashoor.ir/menu/item/f5c38d07-95d6-4477-a2de-10c445d6675a/%D8%B1%DA%AF%D9%88%D9%84%D8%A7%D8%B1
 - موکا بنانا — از ۴٬۱۵۰٬۰۰۰ ریال
@@ -350,4 +350,4 @@
 
 ## Snapshot verification
 
-Last verified against official sources: 2026-12-07T06:00:03Z. Last substantive content change: 2026-12-06T19:45:03Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.
+Last verified against official sources: 2026-12-07T06:15:03Z. Last substantive content change: 2026-12-07T06:15:03Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.
