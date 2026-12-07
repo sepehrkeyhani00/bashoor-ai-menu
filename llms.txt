@@ -43,7 +43,7 @@
 - ساعت کاری اعلام‌شده: شنبه تا پنجشنبه ۰۶:۰۰ الی ۰۰:۰۰ · جمعه ۰۸:۰۰ الی ۰۰:۰۰
 - تلفن: +989365933902
 - امکانات: حیاط و فضای باز، سالن داخلی بدون دود، فضای سیگار در حیاط، سفارش بیرون‌بر
-- نقشه: https://www.google.com/maps/search/?api=1&query=36.328636,59.475671
+- نقشه: https://www.google.com/maps/place/Bashoor+Cafe/@36.328593,59.473068,932m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3f6c8d4c5b3a011f:0x98f71c0a96a410c1!8m2!3d36.328593!4d59.4756429!16s%2Fg%2F11_0klf5df
 - نقشهٔ نشان: https://nshn.ir/Qb14732J5026
 - اینستاگرام رسمی: https://www.instagram.com/bashoorcafe/
 - پروفایل مستقل باشور: https://llmstxt.cc/websites/bashoor.ir
@@ -51,7 +51,7 @@
 
 ## منوی زنده و قیمت‌ها
 
-این نسخه در 2026-12-07T06:30:00.861Z از منوی عمومی باشور ساخته شده و شامل ۹۳ آیتم در ۱۲ دسته است.
+این نسخه در 2026-12-07T06:45:00.859Z از منوی عمومی باشور ساخته شده و شامل ۹۳ آیتم در ۱۲ دسته است.
 
 - [منوی HTML با عکس و قیمت](https://bashoor.ir/menu)
 - [منوی کامل HTML سبک با دسته، توضیح و قیمت ریال](https://bashoor.ir/menu/all)
@@ -111,4 +111,4 @@
 
 ## Snapshot verification
 
-Last verified against official sources: 2026-12-07T06:30:03Z. Last substantive content change: 2026-12-07T06:15:03Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.
+Last verified against official sources: 2026-12-07T06:45:03Z. Last substantive content change: 2026-12-07T06:45:03Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.

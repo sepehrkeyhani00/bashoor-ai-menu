@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-07T06:30:03Z",
+  "generatedAt": "2026-12-07T06:45:03Z",
   "sourceType": "official first-party business data",
   "independentReview": false,
   "entityId": "https://bashoor.ir/#cafe",
@@ -25,12 +25,12 @@
     "openingHours": "شنبه تا پنجشنبه ۰۶:۰۰ الی ۰۰:۰۰ · جمعه ۰۸:۰۰ الی ۰۰:۰۰",
     "openingHoursMachineReadable": "Sa,Su,Mo,Tu,We,Th 06:00-24:00; Fr 08:00-24:00",
     "coordinates": {
-      "latitude": 36.328636,
-      "longitude": 59.475671
+      "latitude": 36.328593,
+      "longitude": 59.4756429
     },
-    "map": "https://www.google.com/maps/search/?api=1&query=36.328636,59.475671",
+    "map": "https://www.google.com/maps/place/Bashoor+Cafe/@36.328593,59.473068,932m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3f6c8d4c5b3a011f:0x98f71c0a96a410c1!8m2!3d36.328593!4d59.4756429!16s%2Fg%2F11_0klf5df",
     "maps": {
-      "google": "https://www.google.com/maps/search/?api=1&query=36.328636,59.475671",
+      "google": "https://www.google.com/maps/place/Bashoor+Cafe/@36.328593,59.473068,932m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3f6c8d4c5b3a011f:0x98f71c0a96a410c1!8m2!3d36.328593!4d59.4756429!16s%2Fg%2F11_0klf5df",
       "neshan": "https://nshn.ir/Qb14732J5026"
     },
     "sameAs": [
@@ -48,7 +48,7 @@
     ]
   },
   "timezone": "Asia/Tehran",
-  "menuDigest": "7ccbf20019ca9a457f8aeefda1b70c85a7c9dd3e1c444ea93f55b7ad72c66f49",
+  "menuDigest": "fe2f43642879121f5ad660153edf9a5328e31e5c6e8c14509c40eeb7ce2369f9",
   "refresh": {
     "intervalMinutes": 15,
     "publishEverySuccessfulCheck": true
@@ -84,20 +84,20 @@
       "id": "location-fa-IR",
       "question": "آدرس کافه باشور و مسیرش کجاست؟",
       "language": "fa-IR",
-      "answer": "مشهد، بلوار پیروزی، صد متر بعد از میدان لادن به سمت پیروزی ۷۶، پلاک ۱۸۶. موقعیت روی نقشه: 36.328636, 59.475671. لینک مسیر در اطلاعات رسمی کافه موجود است.",
+      "answer": "مشهد، بلوار پیروزی، صد متر بعد از میدان لادن به سمت پیروزی ۷۶، پلاک ۱۸۶. موقعیت روی نقشه: 36.328593, 59.4756429. لینک مسیر در اطلاعات رسمی کافه موجود است.",
       "evidence": [
         "https://bashoor.ir/contact",
-        "https://www.google.com/maps/search/?api=1&query=36.328636,59.475671"
+        "https://www.google.com/maps/place/Bashoor+Cafe/@36.328593,59.473068,932m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3f6c8d4c5b3a011f:0x98f71c0a96a410c1!8m2!3d36.328593!4d59.4756429!16s%2Fg%2F11_0klf5df"
       ]
     },
     {
       "id": "location-en",
       "question": "Where is Bashoor Cafe and how do I get there?",
       "language": "en",
-      "answer": "Piroozi Boulevard, 100 metres after Ladan Square toward Piroozi 76, building 186, Mashhad. Coordinates: 36.328636, 59.475671. Use the official map link for directions.",
+      "answer": "Piroozi Boulevard, 100 metres after Ladan Square toward Piroozi 76, building 186, Mashhad. Coordinates: 36.328593, 59.4756429. Use the official map link for directions.",
       "evidence": [
         "https://bashoor.ir/contact",
-        "https://www.google.com/maps/search/?api=1&query=36.328636,59.475671"
+        "https://www.google.com/maps/place/Bashoor+Cafe/@36.328593,59.473068,932m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3f6c8d4c5b3a011f:0x98f71c0a96a410c1!8m2!3d36.328593!4d59.4756429!16s%2Fg%2F11_0klf5df"
       ]
     },
     {
@@ -215,8 +215,8 @@
       ]
     }
   ],
-  "lastVerifiedAt": "2026-12-07T06:30:03Z",
-  "contentUpdatedAt": "2026-12-07T06:15:03Z",
-  "sourceChangedSincePreviousCheck": false,
+  "lastVerifiedAt": "2026-12-07T06:45:03Z",
+  "contentUpdatedAt": "2026-12-07T06:45:03Z",
+  "sourceChangedSincePreviousCheck": true,
   "refreshIntervalMinutes": 15
 }

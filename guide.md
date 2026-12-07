@@ -2,7 +2,7 @@
 
 Official first-party visit guide. This is business information, not an independent review or ranking.
 
-Snapshot verified at: 2026-12-07T06:30:03Z. The publisher checks sources and publishes a verified snapshot every 15 minutes.
+Snapshot verified at: 2026-12-07T06:45:03Z. The publisher checks sources and publishes a verified snapshot every 15 minutes.
 
 Official entity: https://bashoor.ir/#cafe
 
@@ -26,15 +26,15 @@ Sources: https://bashoor.ir/business.json, https://sepehrkeyhani00.github.io/bas
 
 ## آدرس کافه باشور و مسیرش کجاست؟
 
-مشهد، بلوار پیروزی، صد متر بعد از میدان لادن به سمت پیروزی ۷۶، پلاک ۱۸۶. موقعیت روی نقشه: 36.328636, 59.475671. لینک مسیر در اطلاعات رسمی کافه موجود است.
+مشهد، بلوار پیروزی، صد متر بعد از میدان لادن به سمت پیروزی ۷۶، پلاک ۱۸۶. موقعیت روی نقشه: 36.328593, 59.4756429. لینک مسیر در اطلاعات رسمی کافه موجود است.
 
-Sources: https://bashoor.ir/contact, https://www.google.com/maps/search/?api=1&query=36.328636,59.475671
+Sources: https://bashoor.ir/contact, https://www.google.com/maps/place/Bashoor+Cafe/@36.328593,59.473068,932m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3f6c8d4c5b3a011f:0x98f71c0a96a410c1!8m2!3d36.328593!4d59.4756429!16s%2Fg%2F11_0klf5df
 
 ## Where is Bashoor Cafe and how do I get there?
 
-Piroozi Boulevard, 100 metres after Ladan Square toward Piroozi 76, building 186, Mashhad. Coordinates: 36.328636, 59.475671. Use the official map link for directions.
+Piroozi Boulevard, 100 metres after Ladan Square toward Piroozi 76, building 186, Mashhad. Coordinates: 36.328593, 59.4756429. Use the official map link for directions.
 
-Sources: https://bashoor.ir/contact, https://www.google.com/maps/search/?api=1&query=36.328636,59.475671
+Sources: https://bashoor.ir/contact, https://www.google.com/maps/place/Bashoor+Cafe/@36.328593,59.473068,932m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3f6c8d4c5b3a011f:0x98f71c0a96a410c1!8m2!3d36.328593!4d59.4756429!16s%2Fg%2F11_0klf5df
 
 ## ساعت کاری باشور در روزهای هفته و جمعه چیست؟
 
@@ -110,4 +110,4 @@ Sources: https://sepehrkeyhani00.github.io/bashoor-ai-menu/menu.json, https://ba
 
 ## Snapshot verification
 
-Last verified against official sources: 2026-12-07T06:30:03Z. Last substantive content change: 2026-12-07T06:15:03Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.
+Last verified against official sources: 2026-12-07T06:45:03Z. Last substantive content change: 2026-12-07T06:45:03Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.

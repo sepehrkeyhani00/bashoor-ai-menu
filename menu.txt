@@ -5,14 +5,14 @@
 - آدرس: مشهد، بلوار پیروزی، صد متر بعد از میدان لادن به سمت پیروزی ۷۶، پلاک ۱۸۶
 - ساعت کاری اعلام‌شده: شنبه تا پنجشنبه ۰۶:۰۰ الی ۰۰:۰۰ · جمعه ۰۸:۰۰ الی ۰۰:۰۰
 - تلفن: +989365933902
-- موقعیت: https://www.google.com/maps/search/?api=1&query=36.328636,59.475671
+- موقعیت: https://www.google.com/maps/place/Bashoor+Cafe/@36.328593,59.473068,932m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3f6c8d4c5b3a011f:0x98f71c0a96a410c1!8m2!3d36.328593!4d59.4756429!16s%2Fg%2F11_0klf5df
 - نقشهٔ نشان: https://nshn.ir/Qb14732J5026
 - اینستاگرام رسمی: https://www.instagram.com/bashoorcafe/
 - پروفایل مستقل دامنه: https://llmstxt.cc/websites/bashoor.ir
 - نسخهٔ جهانی منو برای دسترسی خارج ایران: https://sepehrkeyhani00.github.io/bashoor-ai-menu/
 - منوی تصویری: https://bashoor.ir/menu
 - نسخهٔ JSON: https://bashoor.ir/menu.json
-- زمان دریافت این نسخه: 2026-12-07T06:30:00.716Z
+- زمان دریافت این نسخه: 2026-12-07T06:45:00.712Z
 - آخرین تغییر ثبت‌شده در منو: 2026-12-02T16:45:17.470Z
 
 قیمت نمایشی هر آیتم به ریال نوشته شده است.
@@ -350,4 +350,4 @@
 
 ## Snapshot verification
 
-Last verified against official sources: 2026-12-07T06:30:03Z. Last substantive content change: 2026-12-07T06:15:03Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.
+Last verified against official sources: 2026-12-07T06:45:03Z. Last substantive content change: 2026-12-07T06:45:03Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.
