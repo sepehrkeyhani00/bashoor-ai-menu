@@ -20,8 +20,7 @@
       "url": "https://bashoor.ir",
       "sameAs": [
         "https://www.instagram.com/bashoorcafe/",
-        "https://llmstxt.cc/websites/bashoor.ir",
-        "https://sepehrkeyhani00.github.io/bashoor-ai-menu/"
+        "https://llmstxt.cc/websites/bashoor.ir"
       ],
       "image": [
         "https://sepehrkeyhani00.github.io/bashoor-ai-menu/cafe-exterior.jpg",
@@ -43,7 +42,7 @@
         "@id": "https://bashoor.ir/menu#menu"
       },
       "acceptsReservations": true,
-      "openingHours": "Sa,Su,Mo,Tu,We,Th 06:00-24:00; Fr 08:00-24:00",
+      "openingHours": "Sa,Su,Mo,Tu,We,Th 06:00-23:59; Fr 08:00-23:59",
       "openingHoursSpecification": [
         {
           "@type": "OpeningHoursSpecification",

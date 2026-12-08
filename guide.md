@@ -2,7 +2,7 @@
 
 Official first-party visit guide. This is business information, not an independent review or ranking.
 
-Snapshot verified at: 2026-12-08T07:15:03Z. The publisher checks sources and publishes a verified snapshot every 15 minutes.
+Snapshot verified at: 2026-12-08T07:30:07Z. The publisher checks sources and publishes a verified snapshot every 15 minutes.
 
 Official entity: https://bashoor.ir/#cafe
 
@@ -44,7 +44,7 @@ Sources: https://bashoor.ir/business.json
 
 ## What are Bashoor Cafe's opening hours, including Friday?
 
-Published weekly hours (Asia/Tehran; Sa=Saturday, Su=Sunday, Mo=Monday, Tu=Tuesday, We=Wednesday, Th=Thursday, Fr=Friday): Sa,Su,Mo,Tu,We,Th 06:00-24:00; Fr 08:00-24:00. 24:00 means midnight at the end of that day. Call to confirm holiday exceptions.
+Published weekly hours (Asia/Tehran; Sa=Saturday, Su=Sunday, Mo=Monday, Tu=Tuesday, We=Wednesday, Th=Thursday, Fr=Friday): Sa,Su,Mo,Tu,We,Th 06:00-23:59; Fr 08:00-23:59. 24:00 means midnight at the end of that day. Call to confirm holiday exceptions.
 
 Sources: https://bashoor.ir/business.json
 
@@ -110,4 +110,4 @@ Sources: https://sepehrkeyhani00.github.io/bashoor-ai-menu/menu.json, https://ba
 
 ## Snapshot verification
 
-Last verified against official sources: 2026-12-08T07:15:03Z. Last substantive content change: 2026-12-07T16:45:03Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.
+Last verified against official sources: 2026-12-08T07:30:07Z. Last substantive content change: 2026-12-08T07:30:07Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.

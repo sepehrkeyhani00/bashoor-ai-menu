@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-08T07:15:03Z",
+  "generatedAt": "2026-12-08T07:30:07Z",
   "lastMenuUpdate": "2026-12-02T16:45:17.470Z",
   "canonicalUrl": "https://bashoor.ir/menu",
   "business": {
@@ -22,7 +22,7 @@
     "address": "مشهد، بلوار پیروزی، صد متر بعد از میدان لادن به سمت پیروزی ۷۶، پلاک ۱۸۶",
     "telephone": "+989365933902",
     "openingHours": "شنبه تا پنجشنبه ۰۶:۰۰ الی ۰۰:۰۰ · جمعه ۰۸:۰۰ الی ۰۰:۰۰",
-    "openingHoursMachineReadable": "Sa,Su,Mo,Tu,We,Th 06:00-24:00; Fr 08:00-24:00",
+    "openingHoursMachineReadable": "Sa,Su,Mo,Tu,We,Th 06:00-23:59; Fr 08:00-23:59",
     "coordinates": {
       "latitude": 36.328593,
       "longitude": 59.4756429
@@ -34,8 +34,7 @@
     },
     "sameAs": [
       "https://www.instagram.com/bashoorcafe/",
-      "https://llmstxt.cc/websites/bashoor.ir",
-      "https://sepehrkeyhani00.github.io/bashoor-ai-menu/"
+      "https://llmstxt.cc/websites/bashoor.ir"
     ],
     "reservations": "https://bashoor.ir/reserve",
     "website": "https://bashoor.ir",
@@ -3110,8 +3109,8 @@
     }
   ],
   "mirrorUrl": "https://sepehrkeyhani00.github.io/bashoor-ai-menu/",
-  "lastVerifiedAt": "2026-12-08T07:15:03Z",
-  "contentUpdatedAt": "2026-12-07T16:45:03Z",
-  "sourceChangedSincePreviousCheck": false,
+  "lastVerifiedAt": "2026-12-08T07:30:07Z",
+  "contentUpdatedAt": "2026-12-08T07:30:07Z",
+  "sourceChangedSincePreviousCheck": true,
   "refreshIntervalMinutes": 15
 }

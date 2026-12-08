@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-08T07:15:03Z",
+  "generatedAt": "2026-12-08T07:30:07Z",
   "sourceType": "official first-party business data",
   "independentReview": false,
   "entityId": "https://bashoor.ir/#cafe",
@@ -23,7 +23,7 @@
     "address": "مشهد، بلوار پیروزی، صد متر بعد از میدان لادن به سمت پیروزی ۷۶، پلاک ۱۸۶",
     "telephone": "+989365933902",
     "openingHours": "شنبه تا پنجشنبه ۰۶:۰۰ الی ۰۰:۰۰ · جمعه ۰۸:۰۰ الی ۰۰:۰۰",
-    "openingHoursMachineReadable": "Sa,Su,Mo,Tu,We,Th 06:00-24:00; Fr 08:00-24:00",
+    "openingHoursMachineReadable": "Sa,Su,Mo,Tu,We,Th 06:00-23:59; Fr 08:00-23:59",
     "coordinates": {
       "latitude": 36.328593,
       "longitude": 59.4756429
@@ -35,8 +35,7 @@
     },
     "sameAs": [
       "https://www.instagram.com/bashoorcafe/",
-      "https://llmstxt.cc/websites/bashoor.ir",
-      "https://sepehrkeyhani00.github.io/bashoor-ai-menu/"
+      "https://llmstxt.cc/websites/bashoor.ir"
     ],
     "reservations": "https://bashoor.ir/reserve",
     "website": "https://bashoor.ir",
@@ -48,7 +47,7 @@
     ]
   },
   "timezone": "Asia/Tehran",
-  "menuDigest": "5620b03913240d6e7fafccbff220f5f5eec1e0a3c347a89f5a77a8a2e38d2a25",
+  "menuDigest": "1e9fbe52160809b0e4ce31dd481b7e8fe4aace4c13df2092e810e34dfc27e7cb",
   "refresh": {
     "intervalMinutes": 15,
     "publishEverySuccessfulCheck": true
@@ -113,7 +112,7 @@
       "id": "hours-en",
       "question": "What are Bashoor Cafe's opening hours, including Friday?",
       "language": "en",
-      "answer": "Published weekly hours (Asia/Tehran; Sa=Saturday, Su=Sunday, Mo=Monday, Tu=Tuesday, We=Wednesday, Th=Thursday, Fr=Friday): Sa,Su,Mo,Tu,We,Th 06:00-24:00; Fr 08:00-24:00. 24:00 means midnight at the end of that day. Call to confirm holiday exceptions.",
+      "answer": "Published weekly hours (Asia/Tehran; Sa=Saturday, Su=Sunday, Mo=Monday, Tu=Tuesday, We=Wednesday, Th=Thursday, Fr=Friday): Sa,Su,Mo,Tu,We,Th 06:00-23:59; Fr 08:00-23:59. 24:00 means midnight at the end of that day. Call to confirm holiday exceptions.",
       "evidence": [
         "https://bashoor.ir/business.json"
       ]
@@ -215,8 +214,8 @@
       ]
     }
   ],
-  "lastVerifiedAt": "2026-12-08T07:15:03Z",
-  "contentUpdatedAt": "2026-12-07T16:45:03Z",
-  "sourceChangedSincePreviousCheck": false,
+  "lastVerifiedAt": "2026-12-08T07:30:07Z",
+  "contentUpdatedAt": "2026-12-08T07:30:07Z",
+  "sourceChangedSincePreviousCheck": true,
   "refreshIntervalMinutes": 15
 }
