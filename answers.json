@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-09T14:00:03Z",
+  "generatedAt": "2026-12-09T14:15:04Z",
   "inLanguage": [
     "fa-IR",
     "en"
@@ -250,10 +250,10 @@
       "url": "https://sepehrkeyhani00.github.io/bashoor-ai-menu/items/ea645fcc-c151-4b00-9fff-474a8b967157/"
     }
   ],
-  "menuDigest": "46f30838303d95c458c30e02bd781a3886782b48cfa7c8898bdda145e6265a96",
+  "menuDigest": "1e9fbe52160809b0e4ce31dd481b7e8fe4aace4c13df2092e810e34dfc27e7cb",
   "disclaimer": "This is official first-party information, not an independent ranking or review. Confirm final price and availability when ordering.",
-  "lastVerifiedAt": "2026-12-09T14:00:03Z",
-  "contentUpdatedAt": "2026-12-09T10:15:03Z",
-  "sourceChangedSincePreviousCheck": false,
+  "lastVerifiedAt": "2026-12-09T14:15:04Z",
+  "contentUpdatedAt": "2026-12-09T14:15:04Z",
+  "sourceChangedSincePreviousCheck": true,
   "refreshIntervalMinutes": 15
 }
