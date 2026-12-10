@@ -39,8 +39,8 @@
 
 تعداد فعلی: **93 آیتم در 12 دسته**  
 آخرین تغییر منو: `2026-12-02T16:45:17.470Z`  
-شناسهٔ محتوای منو: `1e9fbe52160809b0e4ce31dd481b7e8fe4aace4c13df2092e810e34dfc27e7cb`
+شناسهٔ محتوای منو: `46f30838303d95c458c30e02bd781a3886782b48cfa7c8898bdda145e6265a96`
 
 ## Snapshot verification
 
-Last verified against official sources: 2026-12-10T09:45:03Z. Last substantive content change: 2026-12-09T14:15:04Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.
+Last verified against official sources: 2026-12-10T10:00:03Z. Last substantive content change: 2026-12-10T10:00:03Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.

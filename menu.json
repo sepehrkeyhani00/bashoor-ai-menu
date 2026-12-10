@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-10T09:45:03Z",
+  "generatedAt": "2026-12-10T10:00:03Z",
   "lastMenuUpdate": "2026-12-02T16:45:17.470Z",
   "canonicalUrl": "https://bashoor.ir/menu",
   "business": {
@@ -240,7 +240,7 @@
           "descriptionLanguage": "fa-IR",
           "description": "اسپرسو به همراه شیر گرم و فوم شیر",
           "kind": "hot",
-          "popular": false,
+          "popular": true,
           "available": true,
           "basePriceToman": 268000,
           "startingPriceToman": 268000,
@@ -436,7 +436,7 @@
           "descriptionLanguage": "fa-IR",
           "description": "قهوه دمی به روش چکانه‌ای با دستگاه رگولار",
           "kind": "hot",
-          "popular": true,
+          "popular": false,
           "available": true,
           "basePriceToman": 231000,
           "startingPriceToman": 231000,
@@ -3109,8 +3109,8 @@
     }
   ],
   "mirrorUrl": "https://sepehrkeyhani00.github.io/bashoor-ai-menu/",
-  "lastVerifiedAt": "2026-12-10T09:45:03Z",
-  "contentUpdatedAt": "2026-12-09T14:15:04Z",
-  "sourceChangedSincePreviousCheck": false,
+  "lastVerifiedAt": "2026-12-10T10:00:03Z",
+  "contentUpdatedAt": "2026-12-10T10:00:03Z",
+  "sourceChangedSincePreviousCheck": true,
   "refreshIntervalMinutes": 15
 }
