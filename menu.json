@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-16T12:00:03Z",
-  "lastMenuUpdate": "2026-12-02T16:45:17.470Z",
+  "generatedAt": "2026-12-16T12:15:04Z",
+  "lastMenuUpdate": "2026-12-16T12:10:57.266Z",
   "canonicalUrl": "https://bashoor.ir/menu",
   "business": {
     "name": "کافه باشور",
@@ -3021,19 +3021,19 @@
           "kind": "hot",
           "popular": false,
           "available": true,
-          "basePriceToman": 25000,
-          "startingPriceToman": 25000,
-          "startingPriceIRR": 250000,
-          "basePriceDisplay": 250000,
-          "startingPriceDisplay": 250000,
+          "basePriceToman": 15000,
+          "startingPriceToman": 15000,
+          "startingPriceIRR": 150000,
+          "basePriceDisplay": 150000,
+          "startingPriceDisplay": 150000,
           "canonicalUrl": "https://bashoor.ir/menu/item/b439b726-2f6d-45bb-bbb1-62f5ea06d4c1/%D8%A2%D8%A8-%D9%85%D8%B9%D8%AF%D9%86%DB%8C",
           "imageUrl": null,
-          "updatedAt": "2026-09-20T11:43:11.645Z",
+          "updatedAt": "2026-12-16T12:10:57.266Z",
           "optionGroups": [],
           "mirrorUrl": "https://sepehrkeyhani00.github.io/bashoor-ai-menu/items/b439b726-2f6d-45bb-bbb1-62f5ea06d4c1/",
           "priceStatus": "quoted",
-          "priceLabel": "از 25٬000 تومان",
-          "priceLabelEn": "from 25٬000 Toman"
+          "priceLabel": "از 15٬000 تومان",
+          "priceLabelEn": "from 15٬000 Toman"
         },
         {
           "id": "93127fab-d7f7-4b8b-af6f-e04b196c6922",
@@ -3109,8 +3109,8 @@
     }
   ],
   "mirrorUrl": "https://sepehrkeyhani00.github.io/bashoor-ai-menu/",
-  "lastVerifiedAt": "2026-12-16T12:00:03Z",
-  "contentUpdatedAt": "2026-12-10T10:00:03Z",
-  "sourceChangedSincePreviousCheck": false,
+  "lastVerifiedAt": "2026-12-16T12:15:04Z",
+  "contentUpdatedAt": "2026-12-16T12:15:04Z",
+  "sourceChangedSincePreviousCheck": true,
   "refreshIntervalMinutes": 15
 }

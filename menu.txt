@@ -12,8 +12,8 @@
 - نسخهٔ جهانی منو برای دسترسی خارج ایران: https://sepehrkeyhani00.github.io/bashoor-ai-menu/
 - منوی تصویری: https://bashoor.ir/menu
 - نسخهٔ JSON: https://bashoor.ir/menu.json
-- زمان دریافت این نسخه: 2026-12-16T12:00:00.610Z
-- آخرین تغییر ثبت‌شده در منو: 2026-12-02T16:45:17.470Z
+- زمان دریافت این نسخه: 2026-12-16T12:15:00.689Z
+- آخرین تغییر ثبت‌شده در منو: 2026-12-16T12:10:57.266Z
 
 قیمت نمایشی هر آیتم به ریال نوشته شده است.
 
@@ -333,7 +333,7 @@
 
 ## اکسترا
 
-- آب معدنی — ۲۵۰٬۰۰۰ ریال
+- آب معدنی — ۱۵۰٬۰۰۰ ریال
   صفحهٔ آیتم: https://bashoor.ir/menu/item/b439b726-2f6d-45bb-bbb1-62f5ea06d4c1/%D8%A2%D8%A8-%D9%85%D8%B9%D8%AF%D9%86%DB%8C
 - سیروپ اضافه — ۵۳۰٬۰۰۰ ریال
   افزودن ۳۰-۴۰ میل سیروپ دلخواه شما
@@ -350,4 +350,4 @@
 
 ## Snapshot verification
 
-Last verified against official sources: 2026-12-16T12:00:03Z. Last substantive content change: 2026-12-10T10:00:03Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.
+Last verified against official sources: 2026-12-16T12:15:04Z. Last substantive content change: 2026-12-16T12:15:04Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.
