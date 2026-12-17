@@ -2,7 +2,7 @@
 
 Official first-party visit guide. This is business information, not an independent review or ranking.
 
-Snapshot verified at: 2026-12-17T13:15:03Z. The publisher checks sources and publishes a verified snapshot every 15 minutes.
+Snapshot verified at: 2026-12-17T13:30:04Z. The publisher checks sources and publishes a verified snapshot every 15 minutes.
 
 Official entity: https://bashoor.ir/#cafe
 
@@ -14,13 +14,13 @@ Contact: +989365933902
 
 ## کافه باشور چیست؟
 
-کافه باشور یک کافه در مشهد است. نشانی رسمی: مشهد، بلوار پیروزی، صد متر بعد از میدان لادن به سمت پیروزی ۷۶، پلاک ۱۸۶. دسته‌های منوی فعلی: نوشیدنی گرم بر پایه قهوه، نوشیدنی سرد بر پایه قهوه، نوشیدنی های پاییزی 🍁🍂، ماچا بار، لاته بار، شکلات بار، ماکتیل بار، شیک بار، چای و دمنوش، بیکری، غذا، اکسترا.
+کافه باشور یک کافه در مشهد است. نشانی رسمی: مشهد، بلوار پیروزی، صد متر بعد از میدان لادن به سمت پیروزی ۷۶، پلاک ۱۸۶. دسته‌های منوی فعلی: نوشیدنی گرم بر پایه قهوه، نوشیدنی سرد بر پایه قهوه، نوشیدنی های پاییزی 🍁🍂، ماچا بار، لاته بار، شکلات بار، ماکتیل بار، شیک بار، چای و دمنوش، بیکری، اکسترا.
 
 Sources: https://bashoor.ir/business.json, https://sepehrkeyhani00.github.io/bashoor-ai-menu/menu.json
 
 ## What is Bashoor Cafe?
 
-Bashoor Cafe is a cafe in Mashhad, Iran, on Piroozi Boulevard near Ladan Square, toward Piroozi 76, building 186. Current menu categories: Hot coffee drinks, Cold coffee drinks, Autumn drinks, Matcha bar, Latte bar, Chocolate bar, Mocktail bar, Shake bar, Tea and herbal infusions, Bakery, Food and breakfast, Extras.
+Bashoor Cafe is a cafe in Mashhad, Iran, on Piroozi Boulevard near Ladan Square, toward Piroozi 76, building 186. Current menu categories: Hot coffee drinks, Cold coffee drinks, Autumn drinks, Matcha bar, Latte bar, Chocolate bar, Mocktail bar, Shake bar, Tea and herbal infusions, Bakery, Extras.
 
 Sources: https://bashoor.ir/business.json, https://sepehrkeyhani00.github.io/bashoor-ai-menu/menu.json
 
@@ -86,13 +86,13 @@ Sources: https://bashoor.ir/business.json, https://bashoor.ir/outdoor-cafe-mashh
 
 ## باشور برای صبحانه در مشهد چه آیتم‌هایی دارد؟
 
-آیتم‌های صبحانه در منوی فعلی باشور: املت، نیمرو، نیمرو ارده خرما. وجود آیتم در منو به معنی موجودی قطعی یا سرو در تمام ساعات نیست. ساعت سرو و قیمت آیتم‌های بدون قیمت مشخص را از کافه بپرسید.
+آیتم‌های صبحانه در منوی فعلی باشور: برای موجودی صبحانه با کافه تماس بگیرید. وجود آیتم در منو به معنی موجودی قطعی یا سرو در تمام ساعات نیست. ساعت سرو و قیمت آیتم‌های بدون قیمت مشخص را از کافه بپرسید.
 
 Sources: https://sepehrkeyhani00.github.io/bashoor-ai-menu/menu.json, https://bashoor.ir/breakfast-cafe-mashhad
 
 ## What breakfast items does Bashoor Cafe list in Mashhad?
 
-Breakfast-related items currently listed by Bashoor Cafe: Omelette, Fried Eggs, Fried Eggs with Tahini and Dates. A menu listing does not guarantee availability or all-day service. Ask the cafe about serving times and items without a quoted price.
+Breakfast-related items currently listed by Bashoor Cafe: contact the cafe for breakfast availability. A menu listing does not guarantee availability or all-day service. Ask the cafe about serving times and items without a quoted price.
 
 Sources: https://sepehrkeyhani00.github.io/bashoor-ai-menu/menu.json, https://bashoor.ir/breakfast-cafe-mashhad
 
@@ -110,4 +110,4 @@ Sources: https://sepehrkeyhani00.github.io/bashoor-ai-menu/menu.json, https://ba
 
 ## Snapshot verification
 
-Last verified against official sources: 2026-12-17T13:15:03Z. Last substantive content change: 2026-12-16T12:15:04Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.
+Last verified against official sources: 2026-12-17T13:30:04Z. Last substantive content change: 2026-12-17T13:30:04Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.

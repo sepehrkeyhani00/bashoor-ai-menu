@@ -37,10 +37,10 @@
 
 این داده‌ها اطلاعات دست‌اول خود کافه هستند، نه رتبه‌بندی یا نقد مستقل. برای سنجش کیفیت تجربه باید منابع و نظرهای مستقل نیز بررسی شوند.
 
-تعداد فعلی: **93 آیتم در 12 دسته**  
-آخرین تغییر منو: `2026-12-16T12:10:57.266Z`  
-شناسهٔ محتوای منو: `016dab6c8ad7f43965580313ddc6f42966076a17b1ae05078bb9f3e1b8f2d7b0`
+تعداد فعلی: **83 آیتم در 11 دسته**  
+آخرین تغییر منو: `2026-12-17T13:17:41.029Z`  
+شناسهٔ محتوای منو: `bc8afc5aa18a2d9c852b7abfa4f237c3a34fdc252cd75d281833808c5b29a00c`
 
 ## Snapshot verification
 
-Last verified against official sources: 2026-12-17T13:15:03Z. Last substantive content change: 2026-12-16T12:15:04Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.
+Last verified against official sources: 2026-12-17T13:30:04Z. Last substantive content change: 2026-12-17T13:30:04Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.
