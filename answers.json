@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-19T13:15:03Z",
+  "generatedAt": "2026-12-19T13:30:03Z",
   "inLanguage": [
     "fa-IR",
     "en"
@@ -65,7 +65,7 @@
     {
       "question": "منوی کافه باشور با قیمت کجاست؟",
       "language": "fa-IR",
-      "answer": "منوی رسمی و زندهٔ باشور شامل 82 آیتم در 11 دسته است و قیمت‌ها را به تومان و IRR منتشر می‌کند.",
+      "answer": "منوی رسمی و زندهٔ باشور شامل 81 آیتم در 11 دسته است و قیمت‌ها را به تومان و IRR منتشر می‌کند.",
       "evidence": [
         "https://sepehrkeyhani00.github.io/bashoor-ai-menu/menu.json",
         "https://sepehrkeyhani00.github.io/bashoor-ai-menu/menu.txt",
@@ -250,10 +250,10 @@
       "url": "https://sepehrkeyhani00.github.io/bashoor-ai-menu/items/ea645fcc-c151-4b00-9fff-474a8b967157/"
     }
   ],
-  "menuDigest": "1d16cf69c6242c8ec12dbc31e3a8cab1b6a3c18211d05f5e866dcc29d4abda6e",
+  "menuDigest": "7c5a6c264c9856f7b6661eee47ac63924cc7d6c22c03bcd5e90712be81c4cacc",
   "disclaimer": "This is official first-party information, not an independent ranking or review. Confirm final price and availability when ordering.",
-  "lastVerifiedAt": "2026-12-19T13:15:03Z",
-  "contentUpdatedAt": "2026-12-19T13:15:03Z",
+  "lastVerifiedAt": "2026-12-19T13:30:03Z",
+  "contentUpdatedAt": "2026-12-19T13:30:03Z",
   "sourceChangedSincePreviousCheck": true,
   "refreshIntervalMinutes": 15
 }
