@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-19T13:00:03Z",
-  "lastMenuUpdate": "2026-12-17T13:17:41.029Z",
+  "generatedAt": "2026-12-19T13:15:03Z",
+  "lastMenuUpdate": "2026-12-19T13:13:15.955Z",
   "canonicalUrl": "https://bashoor.ir/menu",
   "business": {
     "name": "کافه باشور",
@@ -78,7 +78,7 @@
     "sourceScope": "این اطلاعات رسمی و دست‌اول کافه باشور است؛ برای رتبه‌بندی بی‌طرفانه و کیفیت تجربه باید نظرها و منابع مستقل هم بررسی شوند."
   },
   "categoryCount": 11,
-  "itemCount": 83,
+  "itemCount": 82,
   "categories": [
     {
       "id": "92213ebc-331c-48ac-9e0a-53f4e79a9615",
@@ -924,55 +924,6 @@
           "priceStatus": "quoted",
           "priceLabel": "از 242٬000 تومان",
           "priceLabelEn": "from 242٬000 Toman"
-        },
-        {
-          "id": "c3711140-8ba1-4611-a487-207f23176440",
-          "name": "اورنج اسپرسو",
-          "nameEn": "Orange Espresso",
-          "descriptionLanguage": "fa-IR",
-          "description": null,
-          "kind": "cold",
-          "popular": false,
-          "available": true,
-          "basePriceToman": 310000,
-          "startingPriceToman": 310000,
-          "startingPriceIRR": 3100000,
-          "basePriceDisplay": 3100000,
-          "startingPriceDisplay": 3100000,
-          "canonicalUrl": "https://bashoor.ir/menu/item/c3711140-8ba1-4611-a487-207f23176440/%D8%A7%D9%88%D8%B1%D9%86%D8%AC-%D8%A7%D8%B3%D9%BE%D8%B1%D8%B3%D9%88",
-          "imageUrl": "https://bashoor.ir/menu-assets/iced-americano-orange.webp",
-          "updatedAt": "2026-11-25T14:22:55.997Z",
-          "optionGroups": [
-            {
-              "name": "حالت",
-              "required": true,
-              "type": "variant",
-              "choices": [
-                {
-                  "name": "صد عربیکا",
-                  "description": null,
-                  "priceDeltaToman": 42000,
-                  "priceToman": 352000,
-                  "priceDeltaDisplay": 420000,
-                  "priceDisplay": 3520000,
-                  "imageUrl": null
-                },
-                {
-                  "name": "سی عربیکا",
-                  "description": null,
-                  "priceDeltaToman": 0,
-                  "priceToman": 310000,
-                  "priceDeltaDisplay": 0,
-                  "priceDisplay": 3100000,
-                  "imageUrl": null
-                }
-              ]
-            }
-          ],
-          "mirrorUrl": "https://sepehrkeyhani00.github.io/bashoor-ai-menu/items/c3711140-8ba1-4611-a487-207f23176440/",
-          "priceStatus": "quoted",
-          "priceLabel": "از 310٬000 تومان",
-          "priceLabelEn": "from 310٬000 Toman"
         }
       ],
       "mirrorUrl": "https://sepehrkeyhani00.github.io/bashoor-ai-menu/categories/112a6ad2-f73e-4c4b-b12d-db7e3e82ac0c/"
@@ -1123,29 +1074,6 @@
           "priceStatus": "quoted",
           "priceLabel": "از 384٬000 تومان",
           "priceLabelEn": "from 384٬000 Toman"
-        },
-        {
-          "id": "c8b2316a-8643-4fa4-a018-b16eff855f33",
-          "name": "اورنج چاکلت",
-          "nameEn": "Orange Chocolate",
-          "descriptionLanguage": "fa-IR",
-          "description": "ترکیب آب پرتقال و شکلات گرم",
-          "kind": "hot",
-          "popular": false,
-          "available": true,
-          "basePriceToman": 363000,
-          "startingPriceToman": 363000,
-          "startingPriceIRR": 3630000,
-          "basePriceDisplay": 3630000,
-          "startingPriceDisplay": 3630000,
-          "canonicalUrl": "https://bashoor.ir/menu/item/c8b2316a-8643-4fa4-a018-b16eff855f33/%D8%A7%D9%88%D8%B1%D9%86%D8%AC-%DA%86%D8%A7%DA%A9%D9%84%D8%AA",
-          "imageUrl": null,
-          "updatedAt": "2026-11-25T14:22:55.997Z",
-          "optionGroups": [],
-          "mirrorUrl": "https://sepehrkeyhani00.github.io/bashoor-ai-menu/items/c8b2316a-8643-4fa4-a018-b16eff855f33/",
-          "priceStatus": "quoted",
-          "priceLabel": "از 363٬000 تومان",
-          "priceLabelEn": "from 363٬000 Toman"
         },
         {
           "id": "db49d5c2-dea6-4094-80a8-62cb9f6a323f",
@@ -2820,6 +2748,29 @@
       "canonicalUrl": "https://bashoor.ir/menu/category/25fc6c33-9c32-4cbe-8e98-c0d71f2d0339/%D8%A7%DA%A9%D8%B3%D8%AA%D8%B1%D8%A7",
       "items": [
         {
+          "id": "becd0abe-e34a-4982-827e-0c964456b81b",
+          "name": "بچه نارنجک",
+          "nameEn": "بچه نارنجک",
+          "descriptionLanguage": "fa-IR",
+          "description": "نون خامه ای کوچیک سایز تایز",
+          "kind": "cold",
+          "popular": false,
+          "available": true,
+          "basePriceToman": 30000,
+          "startingPriceToman": 30000,
+          "startingPriceIRR": 300000,
+          "basePriceDisplay": 300000,
+          "startingPriceDisplay": 300000,
+          "canonicalUrl": "https://bashoor.ir/menu/item/becd0abe-e34a-4982-827e-0c964456b81b/%D8%A8%DA%86%D9%87-%D9%86%D8%A7%D8%B1%D9%86%D8%AC%DA%A9",
+          "imageUrl": null,
+          "updatedAt": "2026-12-19T13:13:15.955Z",
+          "optionGroups": [],
+          "mirrorUrl": "https://sepehrkeyhani00.github.io/bashoor-ai-menu/items/becd0abe-e34a-4982-827e-0c964456b81b/",
+          "priceStatus": "quoted",
+          "priceLabel": "از 30٬000 تومان",
+          "priceLabelEn": "from 30٬000 Toman"
+        },
+        {
           "id": "b439b726-2f6d-45bb-bbb1-62f5ea06d4c1",
           "name": "آب معدنی",
           "nameEn": "Mineral Water",
@@ -2870,8 +2821,8 @@
     }
   ],
   "mirrorUrl": "https://sepehrkeyhani00.github.io/bashoor-ai-menu/",
-  "lastVerifiedAt": "2026-12-19T13:00:03Z",
-  "contentUpdatedAt": "2026-12-17T13:30:04Z",
-  "sourceChangedSincePreviousCheck": false,
+  "lastVerifiedAt": "2026-12-19T13:15:03Z",
+  "contentUpdatedAt": "2026-12-19T13:15:03Z",
+  "sourceChangedSincePreviousCheck": true,
   "refreshIntervalMinutes": 15
 }
