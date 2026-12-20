@@ -12,7 +12,7 @@
 - نسخهٔ جهانی منو برای دسترسی خارج ایران: https://sepehrkeyhani00.github.io/bashoor-ai-menu/
 - منوی تصویری: https://bashoor.ir/menu
 - نسخهٔ JSON: https://bashoor.ir/menu.json
-- زمان دریافت این نسخه: 2026-12-20T15:30:00.678Z
+- زمان دریافت این نسخه: 2026-12-20T15:45:00.686Z
 - آخرین تغییر ثبت‌شده در منو: 2026-12-19T13:13:15.955Z
 
 قیمت نمایشی هر آیتم به ریال نوشته شده است.
@@ -27,7 +27,7 @@
   اسپرسو به همراه آب داغ
   صفحهٔ آیتم: https://bashoor.ir/menu/item/cb25eb0b-5187-4081-9f03-37f5939cf476/%D8%A7%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%D9%86%D9%88
   درصد عربیکا (انتخاب الزامی): صد عربیکا: ۲٬۳۱۰٬۰۰۰ ریال؛ سی عربیکا: ۱٬۸۹۰٬۰۰۰ ریال
-- لاته — از ۲٬۶۸۰٬۰۰۰ ریال — پرفروش
+- لاته — از ۲٬۶۸۰٬۰۰۰ ریال
   اسپرسو به همراه شیر گرم
   صفحهٔ آیتم: https://bashoor.ir/menu/item/ea645fcc-c151-4b00-9fff-474a8b967157/%D9%84%D8%A7%D8%AA%D9%87
   درصد عربیکا (انتخاب الزامی): صد عربیکا: ۳٬۱۰۰٬۰۰۰ ریال؛ سی عربیکا: ۲٬۶۸۰٬۰۰۰ ریال
@@ -170,7 +170,7 @@
   ترکیب لاته با سیروپ انبه
   صفحهٔ آیتم: https://bashoor.ir/menu/item/ec47e0d5-cdef-4a96-93c0-7272121a7a42/%D9%85%D8%A7%D9%86%DA%AF%D9%88-%D9%84%D8%A7%D8%AA%D9%87
   حالت (انتخاب الزامی): صد عربیکا: ۳٬۶۳۰٬۰۰۰ ریال؛ سی عربیکا: ۳٬۲۱۰٬۰۰۰ ریال
-- ناتی لاته — از ۳٬۲۱۰٬۰۰۰ ریال
+- ناتی لاته — از ۳٬۲۱۰٬۰۰۰ ریال — پرفروش
   ترکیب لاته با سیروپ فندوق
   صفحهٔ آیتم: https://bashoor.ir/menu/item/81965658-b82b-4bf6-a235-4dc330c10fd9/%D9%86%D8%A7%D8%AA%DB%8C-%D9%84%D8%A7%D8%AA%D9%87
   حالت (انتخاب الزامی): صد عربیکا: ۳٬۶۳۰٬۰۰۰ ریال؛ سی عربیکا: ۳٬۲۱۰٬۰۰۰ ریال
@@ -318,4 +318,4 @@
 
 ## Snapshot verification
 
-Last verified against official sources: 2026-12-20T15:30:03Z. Last substantive content change: 2026-12-19T13:30:03Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.
+Last verified against official sources: 2026-12-20T15:45:03Z. Last substantive content change: 2026-12-20T15:45:03Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.
