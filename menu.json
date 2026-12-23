@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-23T12:00:04Z",
-  "lastMenuUpdate": "2026-12-19T13:13:15.955Z",
+  "generatedAt": "2026-12-23T12:15:03Z",
+  "lastMenuUpdate": "2026-12-23T12:03:03.393Z",
   "canonicalUrl": "https://bashoor.ir/menu",
   "business": {
     "name": "کافه باشور",
@@ -2624,6 +2624,29 @@
           "priceLabelEn": "from 358٬000 Toman"
         },
         {
+          "id": "becd0abe-e34a-4982-827e-0c964456b81b",
+          "name": "بچه نارنجک",
+          "nameEn": "بچه نارنجک",
+          "descriptionLanguage": "fa-IR",
+          "description": "نون خامه ای کوچیک سایز تازه",
+          "kind": "cold",
+          "popular": false,
+          "available": true,
+          "basePriceToman": 30000,
+          "startingPriceToman": 30000,
+          "startingPriceIRR": 300000,
+          "basePriceDisplay": 300000,
+          "startingPriceDisplay": 300000,
+          "canonicalUrl": "https://bashoor.ir/menu/item/becd0abe-e34a-4982-827e-0c964456b81b/%D8%A8%DA%86%D9%87-%D9%86%D8%A7%D8%B1%D9%86%D8%AC%DA%A9",
+          "imageUrl": null,
+          "updatedAt": "2026-12-23T12:03:03.393Z",
+          "optionGroups": [],
+          "mirrorUrl": "https://sepehrkeyhani00.github.io/bashoor-ai-menu/items/becd0abe-e34a-4982-827e-0c964456b81b/",
+          "priceStatus": "quoted",
+          "priceLabel": "از 30٬000 تومان",
+          "priceLabelEn": "from 30٬000 Toman"
+        },
+        {
           "id": "21f3a8f6-caba-4337-936e-653bf0fe4750",
           "name": "کوکی شکلاتی",
           "nameEn": "کوکی شکلاتی",
@@ -2725,29 +2748,6 @@
       "canonicalUrl": "https://bashoor.ir/menu/category/25fc6c33-9c32-4cbe-8e98-c0d71f2d0339/%D8%A7%DA%A9%D8%B3%D8%AA%D8%B1%D8%A7",
       "items": [
         {
-          "id": "becd0abe-e34a-4982-827e-0c964456b81b",
-          "name": "بچه نارنجک",
-          "nameEn": "بچه نارنجک",
-          "descriptionLanguage": "fa-IR",
-          "description": "نون خامه ای کوچیک سایز تایز",
-          "kind": "cold",
-          "popular": false,
-          "available": true,
-          "basePriceToman": 30000,
-          "startingPriceToman": 30000,
-          "startingPriceIRR": 300000,
-          "basePriceDisplay": 300000,
-          "startingPriceDisplay": 300000,
-          "canonicalUrl": "https://bashoor.ir/menu/item/becd0abe-e34a-4982-827e-0c964456b81b/%D8%A8%DA%86%D9%87-%D9%86%D8%A7%D8%B1%D9%86%D8%AC%DA%A9",
-          "imageUrl": null,
-          "updatedAt": "2026-12-19T13:13:15.955Z",
-          "optionGroups": [],
-          "mirrorUrl": "https://sepehrkeyhani00.github.io/bashoor-ai-menu/items/becd0abe-e34a-4982-827e-0c964456b81b/",
-          "priceStatus": "quoted",
-          "priceLabel": "از 30٬000 تومان",
-          "priceLabelEn": "from 30٬000 Toman"
-        },
-        {
           "id": "b439b726-2f6d-45bb-bbb1-62f5ea06d4c1",
           "name": "آب معدنی",
           "nameEn": "Mineral Water",
@@ -2798,8 +2798,8 @@
     }
   ],
   "mirrorUrl": "https://sepehrkeyhani00.github.io/bashoor-ai-menu/",
-  "lastVerifiedAt": "2026-12-23T12:00:04Z",
-  "contentUpdatedAt": "2026-12-23T06:15:04Z",
-  "sourceChangedSincePreviousCheck": false,
+  "lastVerifiedAt": "2026-12-23T12:15:03Z",
+  "contentUpdatedAt": "2026-12-23T12:15:03Z",
+  "sourceChangedSincePreviousCheck": true,
   "refreshIntervalMinutes": 15
 }

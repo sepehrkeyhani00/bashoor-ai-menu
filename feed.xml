@@ -6,7 +6,7 @@
     <atom:link href="https://bashoor.ir/menu/feed.xml" rel="self" type="application/rss+xml" />
     <description>کافه باشور در بلوار پیروزی مشهد؛ منوی رسمی شامل ۸۱ آیتم با قیمت روز.</description>
     <language>fa-IR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:15:01 GMT</lastBuildDate>
     <generator>Bashoor live menu</generator>
     <copyright>کافه باشور</copyright>
     <georss:point>36.328593 59.4756429</georss:point>
@@ -603,6 +603,14 @@
       <pubDate>Thu, 17 Dec 2026 13:17:41 GMT</pubDate>
     </item>
     <item>
+      <title>بچه نارنجک — از ۳۰۰٬۰۰۰ ریال</title>
+      <link>https://bashoor.ir/menu/item/becd0abe-e34a-4982-827e-0c964456b81b/%D8%A8%DA%86%D9%87-%D9%86%D8%A7%D8%B1%D9%86%D8%AC%DA%A9</link>
+      <guid isPermaLink="true">https://bashoor.ir/menu/item/becd0abe-e34a-4982-827e-0c964456b81b/%D8%A8%DA%86%D9%87-%D9%86%D8%A7%D8%B1%D9%86%D8%AC%DA%A9</guid>
+      <category>بیکری</category>
+      <description>نون خامه ای کوچیک سایز تازه قیمت شروع: ۳۰۰٬۰۰۰ ریال. در منوی فعال موجود است.</description>
+      <pubDate>Wed, 23 Dec 2026 12:03:03 GMT</pubDate>
+    </item>
+    <item>
       <title>کوکی شکلاتی — از ۱٬۳۶۰٬۰۰۰ ریال</title>
       <link>https://bashoor.ir/menu/item/21f3a8f6-caba-4337-936e-653bf0fe4750/%DA%A9%D9%88%DA%A9%DB%8C-%D8%B4%DA%A9%D9%84%D8%A7%D8%AA%DB%8C</link>
       <guid isPermaLink="true">https://bashoor.ir/menu/item/21f3a8f6-caba-4337-936e-653bf0fe4750/%DA%A9%D9%88%DA%A9%DB%8C-%D8%B4%DA%A9%D9%84%D8%A7%D8%AA%DB%8C</guid>
@@ -633,14 +641,6 @@
       <category>بیکری</category>
       <description>قیمت شروع: ۲۱۰٬۰۰۰ ریال. در منوی فعال موجود است.</description>
       <pubDate>Wed, 25 Nov 2026 14:22:55 GMT</pubDate>
-    </item>
-    <item>
-      <title>بچه نارنجک — از ۳۰۰٬۰۰۰ ریال</title>
-      <link>https://bashoor.ir/menu/item/becd0abe-e34a-4982-827e-0c964456b81b/%D8%A8%DA%86%D9%87-%D9%86%D8%A7%D8%B1%D9%86%D8%AC%DA%A9</link>
-      <guid isPermaLink="true">https://bashoor.ir/menu/item/becd0abe-e34a-4982-827e-0c964456b81b/%D8%A8%DA%86%D9%87-%D9%86%D8%A7%D8%B1%D9%86%D8%AC%DA%A9</guid>
-      <category>اکسترا</category>
-      <description>نون خامه ای کوچیک سایز تایز قیمت شروع: ۳۰۰٬۰۰۰ ریال. در منوی فعال موجود است.</description>
-      <pubDate>Sat, 19 Dec 2026 13:13:15 GMT</pubDate>
     </item>
     <item>
       <title>آب معدنی — از ۱۵۰٬۰۰۰ ریال</title>
