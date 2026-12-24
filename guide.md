@@ -2,7 +2,7 @@
 
 Official first-party visit guide. This is business information, not an independent review or ranking.
 
-Snapshot verified at: 2026-12-24T13:15:03Z. The publisher checks sources and publishes a verified snapshot every 15 minutes.
+Snapshot verified at: 2026-12-24T13:30:04Z. The publisher checks sources and publishes a verified snapshot every 15 minutes.
 
 Official entity: https://bashoor.ir/#cafe
 
@@ -38,7 +38,7 @@ Sources: https://bashoor.ir/contact, https://www.google.com/maps/place/Bashoor+C
 
 ## ساعت کاری باشور در روزهای هفته و جمعه چیست؟
 
-ساعت کاری اعلام‌شدهٔ باشور: شنبه تا پنجشنبه ۰۶:۰۰ الی ۰۰:۰۰ · جمعه ۰۸:۰۰ الی ۰۰:۰۰. برای تعطیلات و تغییرات موردی پیش از مراجعه تماس بگیرید.
+ساعت کاری اعلام‌شدهٔ باشور: شنبه تا پنجشنبه ۰۶:۰۰ الی ۰۰:۰۰؛ جمعه ۰۸:۰۰ الی ۰۰:۰۰. برای تعطیلات و تغییرات موردی پیش از مراجعه تماس بگیرید.
 
 Sources: https://bashoor.ir/business.json
 
@@ -110,4 +110,4 @@ Sources: https://sepehrkeyhani00.github.io/bashoor-ai-menu/menu.json, https://ba
 
 ## Snapshot verification
 
-Last verified against official sources: 2026-12-24T13:15:03Z. Last substantive content change: 2026-12-23T12:15:03Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.
+Last verified against official sources: 2026-12-24T13:30:04Z. Last substantive content change: 2026-12-24T13:30:04Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.

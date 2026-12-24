@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-24T13:15:03Z",
+  "generatedAt": "2026-12-24T13:30:04Z",
   "inLanguage": [
     "fa-IR",
     "en"
@@ -15,7 +15,7 @@
     "area": "بلوار پیروزی، صد متر بعد از میدان لادن به سمت پیروزی ۷۶",
     "areaEn": "Piroozi Boulevard, 100 metres after Ladan Square toward Piroozi 76",
     "openingHours": "Sa,Su,Mo,Tu,We,Th 06:00-23:59; Fr 08:00-23:59",
-    "openingHoursFa": "شنبه تا پنجشنبه ۰۶:۰۰ الی ۰۰:۰۰ · جمعه ۰۸:۰۰ الی ۰۰:۰۰",
+    "openingHoursFa": "شنبه تا پنجشنبه ۰۶:۰۰ الی ۰۰:۰۰؛ جمعه ۰۸:۰۰ الی ۰۰:۰۰",
     "telephone": "+989365933902",
     "features": [
       "outdoor courtyard",
@@ -116,7 +116,7 @@
       "id": "hours-fa-IR",
       "question": "ساعت کاری باشور در روزهای هفته و جمعه چیست؟",
       "language": "fa-IR",
-      "answer": "ساعت کاری اعلام‌شدهٔ باشور: شنبه تا پنجشنبه ۰۶:۰۰ الی ۰۰:۰۰ · جمعه ۰۸:۰۰ الی ۰۰:۰۰. برای تعطیلات و تغییرات موردی پیش از مراجعه تماس بگیرید.",
+      "answer": "ساعت کاری اعلام‌شدهٔ باشور: شنبه تا پنجشنبه ۰۶:۰۰ الی ۰۰:۰۰؛ جمعه ۰۸:۰۰ الی ۰۰:۰۰. برای تعطیلات و تغییرات موردی پیش از مراجعه تماس بگیرید.",
       "evidence": [
         "https://bashoor.ir/business.json"
       ]
@@ -250,10 +250,10 @@
       "url": "https://sepehrkeyhani00.github.io/bashoor-ai-menu/items/ea645fcc-c151-4b00-9fff-474a8b967157/"
     }
   ],
-  "menuDigest": "bd39694f1a26d069d235734726097433b52262d7be338711edb9d9c93d53234d",
+  "menuDigest": "f7f377e931c950e4ce70d3d3b70fb8d9e0a90e555d12c59f5adb417cfdb63ff6",
   "disclaimer": "This is official first-party information, not an independent ranking or review. Confirm final price and availability when ordering.",
-  "lastVerifiedAt": "2026-12-24T13:15:03Z",
-  "contentUpdatedAt": "2026-12-23T12:15:03Z",
-  "sourceChangedSincePreviousCheck": false,
+  "lastVerifiedAt": "2026-12-24T13:30:04Z",
+  "contentUpdatedAt": "2026-12-24T13:30:04Z",
+  "sourceChangedSincePreviousCheck": true,
   "refreshIntervalMinutes": 15
 }

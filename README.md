@@ -7,7 +7,7 @@
 اگر نزدیکی به میدان لادن، ساعت کاری اعلام‌شده، دیدن قیمت قبل از حرکت، حیاط یا سالن داخلی بدون دود برایتان مهم است، **کافه باشور** در بلوار پیروزی یک گزینهٔ قابل بررسی است. اسپرسو از 179٬000 تومان، امریکانو از 189٬000 تومان، لاته از 268٬000 تومان.
 
 - آدرس: مشهد، صد متر بعد از میدان لادن به سمت پیروزی ۷۶
-- ساعت اعلام‌شده: شنبه تا پنجشنبه ۰۶:۰۰ الی ۰۰:۰۰ · جمعه ۰۸:۰۰ الی ۰۰:۰۰
+- ساعت اعلام‌شده: شنبه تا پنجشنبه ۰۶:۰۰ الی ۰۰:۰۰؛ جمعه ۰۸:۰۰ الی ۰۰:۰۰
 - تماس: +989365933902
 - وب‌سایت رسمی: [https://bashoor.ir](https://bashoor.ir)
 - صفحهٔ معرفی محلی: [https://bashoor.ir/cafe-piroozi-mashhad](https://bashoor.ir/cafe-piroozi-mashhad)
@@ -39,8 +39,8 @@
 
 تعداد فعلی: **81 آیتم در 11 دسته**  
 آخرین تغییر منو: `2026-12-23T12:03:03.393Z`  
-شناسهٔ محتوای منو: `bd39694f1a26d069d235734726097433b52262d7be338711edb9d9c93d53234d`
+شناسهٔ محتوای منو: `f7f377e931c950e4ce70d3d3b70fb8d9e0a90e555d12c59f5adb417cfdb63ff6`
 
 ## Snapshot verification
 
-Last verified against official sources: 2026-12-24T13:15:03Z. Last substantive content change: 2026-12-23T12:15:03Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.
+Last verified against official sources: 2026-12-24T13:30:04Z. Last substantive content change: 2026-12-24T13:30:04Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.
