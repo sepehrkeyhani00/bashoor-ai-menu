@@ -12,7 +12,7 @@
 - نسخهٔ جهانی منو برای دسترسی خارج ایران: https://sepehrkeyhani00.github.io/bashoor-ai-menu/
 - منوی تصویری: https://bashoor.ir/menu
 - نسخهٔ JSON: https://bashoor.ir/menu.json
-- زمان دریافت این نسخه: 2026-12-28T20:15:00.869Z
+- زمان دریافت این نسخه: 2026-12-28T20:30:01.015Z
 - آخرین تغییر ثبت‌شده در منو: 2026-12-23T12:03:03.393Z
 
 قیمت نمایشی هر آیتم به ریال نوشته شده است.
@@ -146,10 +146,6 @@
   ترکیب لاته و شیر تغلیظ شده
   صفحهٔ آیتم: https://bashoor.ir/menu/item/118e52c8-ebfb-4a8e-b7b2-1d135282ddae/%D8%A7%D8%B3%D9%BE%D9%86%DB%8C%D8%B4-%D9%84%D8%A7%D8%AA%D9%87
   حالت (انتخاب الزامی): صد عربیکا: ۳٬۸۴۰٬۰۰۰ ریال؛ سی عربیکا: ۳٬۴۲۰٬۰۰۰ ریال
-- بری لاته — از ۳٬۲۱۰٬۰۰۰ ریال
-  ترکیب لاته با سیروپ آلبالو
-  صفحهٔ آیتم: https://bashoor.ir/menu/item/be8b5039-d90e-4d1f-9f97-1515208b137c/%D8%A8%D8%B1%DB%8C-%D9%84%D8%A7%D8%AA%D9%87
-  حالت (انتخاب الزامی): صد عربیکا: ۳٬۶۳۰٬۰۰۰ ریال؛ سی عربیکا: ۳٬۲۱۰٬۰۰۰ ریال
 - پینات لاته — از ۳٬۵۷۰٬۰۰۰ ریال
   ترکیب لاته و کره بادام زمینی
   صفحهٔ آیتم: https://bashoor.ir/menu/item/bb7bed91-cf5b-48f9-acea-420944f91b96/%D9%BE%DB%8C%D9%86%D8%A7%D8%AA-%D9%84%D8%A7%D8%AA%D9%87
@@ -166,10 +162,6 @@
   ترکیب لاته و ارده و خرما
   صفحهٔ آیتم: https://bashoor.ir/menu/item/312eacda-3f2c-48f9-9415-c15402bf96bc/%D9%84%D8%A7%D8%AA%D9%87-%D8%A7%D8%B1%D8%AF%D9%87-%D8%AE%D8%B1%D9%85%D8%A7
   حالت (انتخاب الزامی): صد عربیکا: ۴٬۵۷۰٬۰۰۰ ریال؛ سی عربیکا: ۴٬۱۵۰٬۰۰۰ ریال
-- مانگو لاته — از ۳٬۲۱۰٬۰۰۰ ریال
-  ترکیب لاته با سیروپ انبه
-  صفحهٔ آیتم: https://bashoor.ir/menu/item/ec47e0d5-cdef-4a96-93c0-7272121a7a42/%D9%85%D8%A7%D9%86%DA%AF%D9%88-%D9%84%D8%A7%D8%AA%D9%87
-  حالت (انتخاب الزامی): صد عربیکا: ۳٬۶۳۰٬۰۰۰ ریال؛ سی عربیکا: ۳٬۲۱۰٬۰۰۰ ریال
 - ناتی لاته — از ۳٬۲۱۰٬۰۰۰ ریال — پرفروش
   ترکیب لاته با سیروپ فندوق
   صفحهٔ آیتم: https://bashoor.ir/menu/item/81965658-b82b-4bf6-a235-4dc330c10fd9/%D9%86%D8%A7%D8%AA%DB%8C-%D9%84%D8%A7%D8%AA%D9%87
@@ -318,4 +310,4 @@
 
 ## Snapshot verification
 
-Last verified against official sources: 2026-12-28T20:15:04Z. Last substantive content change: 2026-12-28T19:30:04Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.
+Last verified against official sources: 2026-12-28T20:30:04Z. Last substantive content change: 2026-12-28T20:30:04Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-28T20:15:04Z",
+  "generatedAt": "2026-12-28T20:30:04Z",
   "lastMenuUpdate": "2026-12-23T12:03:03.393Z",
   "canonicalUrl": "https://bashoor.ir/menu",
   "business": {
@@ -78,7 +78,7 @@
     "sourceScope": "این اطلاعات رسمی و دست‌اول کافه باشور است؛ برای رتبه‌بندی بی‌طرفانه و کیفیت تجربه باید نظرها و منابع مستقل هم بررسی شوند."
   },
   "categoryCount": 11,
-  "itemCount": 81,
+  "itemCount": 79,
   "categories": [
     {
       "id": "92213ebc-331c-48ac-9e0a-53f4e79a9615",
@@ -1353,55 +1353,6 @@
           "priceLabelEn": "from 342٬000 Toman"
         },
         {
-          "id": "be8b5039-d90e-4d1f-9f97-1515208b137c",
-          "name": "بری لاته",
-          "nameEn": "Berry Latte",
-          "descriptionLanguage": "fa-IR",
-          "description": "ترکیب لاته با سیروپ آلبالو",
-          "kind": "hot",
-          "popular": false,
-          "available": true,
-          "basePriceToman": 321000,
-          "startingPriceToman": 321000,
-          "startingPriceIRR": 3210000,
-          "basePriceDisplay": 3210000,
-          "startingPriceDisplay": 3210000,
-          "canonicalUrl": "https://bashoor.ir/menu/item/be8b5039-d90e-4d1f-9f97-1515208b137c/%D8%A8%D8%B1%DB%8C-%D9%84%D8%A7%D8%AA%D9%87",
-          "imageUrl": "https://bashoor.ir/uploads/img_1786745031413_266247327.webp",
-          "updatedAt": "2026-11-25T14:22:55.997Z",
-          "optionGroups": [
-            {
-              "name": "حالت",
-              "required": true,
-              "type": "variant",
-              "choices": [
-                {
-                  "name": "صد عربیکا",
-                  "description": null,
-                  "priceDeltaToman": 42000,
-                  "priceToman": 363000,
-                  "priceDeltaDisplay": 420000,
-                  "priceDisplay": 3630000,
-                  "imageUrl": null
-                },
-                {
-                  "name": "سی عربیکا",
-                  "description": null,
-                  "priceDeltaToman": 0,
-                  "priceToman": 321000,
-                  "priceDeltaDisplay": 0,
-                  "priceDisplay": 3210000,
-                  "imageUrl": null
-                }
-              ]
-            }
-          ],
-          "mirrorUrl": "https://sepehrkeyhani00.github.io/bashoor-ai-menu/items/be8b5039-d90e-4d1f-9f97-1515208b137c/",
-          "priceStatus": "quoted",
-          "priceLabel": "از 321٬000 تومان",
-          "priceLabelEn": "from 321٬000 Toman"
-        },
-        {
           "id": "bb7bed91-cf5b-48f9-acea-420944f91b96",
           "name": "پینات لاته",
           "nameEn": "Peanut Latte",
@@ -1596,55 +1547,6 @@
           "priceStatus": "quoted",
           "priceLabel": "از 415٬000 تومان",
           "priceLabelEn": "from 415٬000 Toman"
-        },
-        {
-          "id": "ec47e0d5-cdef-4a96-93c0-7272121a7a42",
-          "name": "مانگو لاته",
-          "nameEn": "Mango Latte",
-          "descriptionLanguage": "fa-IR",
-          "description": "ترکیب لاته با سیروپ انبه",
-          "kind": "hot",
-          "popular": false,
-          "available": true,
-          "basePriceToman": 321000,
-          "startingPriceToman": 321000,
-          "startingPriceIRR": 3210000,
-          "basePriceDisplay": 3210000,
-          "startingPriceDisplay": 3210000,
-          "canonicalUrl": "https://bashoor.ir/menu/item/ec47e0d5-cdef-4a96-93c0-7272121a7a42/%D9%85%D8%A7%D9%86%DA%AF%D9%88-%D9%84%D8%A7%D8%AA%D9%87",
-          "imageUrl": "https://bashoor.ir/uploads/img_1786745032087_229389008.webp",
-          "updatedAt": "2026-11-25T14:22:55.997Z",
-          "optionGroups": [
-            {
-              "name": "حالت",
-              "required": true,
-              "type": "variant",
-              "choices": [
-                {
-                  "name": "صد عربیکا",
-                  "description": null,
-                  "priceDeltaToman": 42000,
-                  "priceToman": 363000,
-                  "priceDeltaDisplay": 420000,
-                  "priceDisplay": 3630000,
-                  "imageUrl": null
-                },
-                {
-                  "name": "سی عربیکا",
-                  "description": null,
-                  "priceDeltaToman": 0,
-                  "priceToman": 321000,
-                  "priceDeltaDisplay": 0,
-                  "priceDisplay": 3210000,
-                  "imageUrl": null
-                }
-              ]
-            }
-          ],
-          "mirrorUrl": "https://sepehrkeyhani00.github.io/bashoor-ai-menu/items/ec47e0d5-cdef-4a96-93c0-7272121a7a42/",
-          "priceStatus": "quoted",
-          "priceLabel": "از 321٬000 تومان",
-          "priceLabelEn": "from 321٬000 Toman"
         },
         {
           "id": "81965658-b82b-4bf6-a235-4dc330c10fd9",
@@ -2798,8 +2700,8 @@
     }
   ],
   "mirrorUrl": "https://sepehrkeyhani00.github.io/bashoor-ai-menu/",
-  "lastVerifiedAt": "2026-12-28T20:15:04Z",
-  "contentUpdatedAt": "2026-12-28T19:30:04Z",
-  "sourceChangedSincePreviousCheck": false,
+  "lastVerifiedAt": "2026-12-28T20:30:04Z",
+  "contentUpdatedAt": "2026-12-28T20:30:04Z",
+  "sourceChangedSincePreviousCheck": true,
   "refreshIntervalMinutes": 15
 }
