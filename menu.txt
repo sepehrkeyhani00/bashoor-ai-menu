@@ -12,7 +12,7 @@
 - نسخهٔ جهانی منو برای دسترسی خارج ایران: https://sepehrkeyhani00.github.io/bashoor-ai-menu/
 - منوی تصویری: https://bashoor.ir/menu
 - نسخهٔ JSON: https://bashoor.ir/menu.json
-- زمان دریافت این نسخه: 2026-12-28T19:15:00.737Z
+- زمان دریافت این نسخه: 2026-12-28T19:30:00.946Z
 - آخرین تغییر ثبت‌شده در منو: 2026-12-23T12:03:03.393Z
 
 قیمت نمایشی هر آیتم به ریال نوشته شده است.
@@ -27,7 +27,7 @@
   اسپرسو به همراه آب داغ
   صفحهٔ آیتم: https://bashoor.ir/menu/item/cb25eb0b-5187-4081-9f03-37f5939cf476/%D8%A7%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%D9%86%D9%88
   درصد عربیکا (انتخاب الزامی): صد عربیکا: ۲٬۳۱۰٬۰۰۰ ریال؛ سی عربیکا: ۱٬۸۹۰٬۰۰۰ ریال
-- لاته — از ۲٬۶۸۰٬۰۰۰ ریال — پرفروش
+- لاته — از ۲٬۶۸۰٬۰۰۰ ریال
   اسپرسو به همراه شیر گرم
   صفحهٔ آیتم: https://bashoor.ir/menu/item/ea645fcc-c151-4b00-9fff-474a8b967157/%D9%84%D8%A7%D8%AA%D9%87
   درصد عربیکا (انتخاب الزامی): صد عربیکا: ۳٬۱۰۰٬۰۰۰ ریال؛ سی عربیکا: ۲٬۶۸۰٬۰۰۰ ریال
@@ -271,7 +271,7 @@
 - بری آیس تی — ۳٬۰۰۰٬۰۰۰ ریال
   چای دم کرده تخصصی با طعم ترش به همراه یخ
   صفحهٔ آیتم: https://bashoor.ir/menu/item/d00cfdfb-0980-49f2-9529-3352e72a0f78/%D8%A8%D8%B1%DB%8C-%D8%A2%DB%8C%D8%B3-%D8%AA%DB%8C
-- دمنوش وصال — ۲٬۲۱۰٬۰۰۰ ریال
+- دمنوش وصال — ۲٬۲۱۰٬۰۰۰ ریال — پرفروش
   لمون گرس به همراه فلفل، زنجبیل و نعنا (قابلیت سرو بصورت سرد)
   صفحهٔ آیتم: https://bashoor.ir/menu/item/ee67339b-f8e5-4b01-b450-d4963c5896f7/%D8%AF%D9%85%D9%86%D9%88%D8%B4-%D9%88%D8%B5%D8%A7%D9%84
 - دمنوش یاس — ۲٬۰۵۰٬۰۰۰ ریال
@@ -318,4 +318,4 @@
 
 ## Snapshot verification
 
-Last verified against official sources: 2026-12-28T19:15:04Z. Last substantive content change: 2026-12-28T11:15:03Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.
+Last verified against official sources: 2026-12-28T19:30:04Z. Last substantive content change: 2026-12-28T19:30:04Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.
