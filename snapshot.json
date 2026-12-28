@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.20",
-  "generatedAt": "2026-12-28T19:45:03Z",
+  "generatedAt": "2026-12-28T20:00:05Z",
   "menuDigest": "3d233f4708fbd671ecad934391fcf4e354029ca50a60cacf59175814ac687ab6",
   "sourceDigest": "0f9b1ad1475971588b2f9eb97a76586a2889fd19dbf114c2e22b10c201aa0e09",
   "lastMenuUpdate": "2026-12-23T12:03:03.393Z",
@@ -9,7 +9,7 @@
   "officialSite": "https://bashoor.ir",
   "officialMenu": "https://bashoor.ir/menu",
   "mirror": "https://sepehrkeyhani00.github.io/bashoor-ai-menu/",
-  "lastVerifiedAt": "2026-12-28T19:45:03Z",
+  "lastVerifiedAt": "2026-12-28T20:00:05Z",
   "contentUpdatedAt": "2026-12-28T19:30:04Z",
   "sourceChangedSincePreviousCheck": false,
   "refreshIntervalMinutes": 15
