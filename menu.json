@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-28T20:45:03Z",
+  "generatedAt": "2026-12-28T21:00:05Z",
   "lastMenuUpdate": "2026-12-23T12:03:03.393Z",
   "canonicalUrl": "https://bashoor.ir/menu",
   "business": {
@@ -191,7 +191,7 @@
           "descriptionLanguage": "fa-IR",
           "description": "اسپرسو به همراه شیر گرم",
           "kind": "hot",
-          "popular": false,
+          "popular": true,
           "available": true,
           "basePriceToman": 268000,
           "startingPriceToman": 268000,
@@ -2408,7 +2408,7 @@
           "descriptionLanguage": "fa-IR",
           "description": "لمون گرس به همراه فلفل، زنجبیل و نعنا (قابلیت سرو بصورت سرد)",
           "kind": "hot",
-          "popular": true,
+          "popular": false,
           "available": true,
           "basePriceToman": 221000,
           "startingPriceToman": 221000,
@@ -2700,8 +2700,8 @@
     }
   ],
   "mirrorUrl": "https://sepehrkeyhani00.github.io/bashoor-ai-menu/",
-  "lastVerifiedAt": "2026-12-28T20:45:03Z",
-  "contentUpdatedAt": "2026-12-28T20:30:04Z",
-  "sourceChangedSincePreviousCheck": false,
+  "lastVerifiedAt": "2026-12-28T21:00:05Z",
+  "contentUpdatedAt": "2026-12-28T21:00:05Z",
+  "sourceChangedSincePreviousCheck": true,
   "refreshIntervalMinutes": 15
 }
