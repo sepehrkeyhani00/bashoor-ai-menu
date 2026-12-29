@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-29T14:30:04Z",
+  "generatedAt": "2026-12-29T14:45:03Z",
   "sourceType": "official first-party business data",
   "independentReview": false,
   "entityId": "https://bashoor.ir/#cafe",
@@ -47,7 +47,7 @@
     ]
   },
   "timezone": "Asia/Tehran",
-  "menuDigest": "9cfd36f9b231f37a65422b1e5342d677c83c5cefe86cf32fa994644b572fa95c",
+  "menuDigest": "9be447df2d84bee1b87edc94df01512eb832c628faf6fdee607167fd83b990ba",
   "refresh": {
     "intervalMinutes": 15,
     "publishEverySuccessfulCheck": true
@@ -214,8 +214,8 @@
       ]
     }
   ],
-  "lastVerifiedAt": "2026-12-29T14:30:04Z",
-  "contentUpdatedAt": "2026-12-28T21:00:05Z",
-  "sourceChangedSincePreviousCheck": false,
+  "lastVerifiedAt": "2026-12-29T14:45:03Z",
+  "contentUpdatedAt": "2026-12-29T14:45:03Z",
+  "sourceChangedSincePreviousCheck": true,
   "refreshIntervalMinutes": 15
 }
