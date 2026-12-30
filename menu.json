@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-30T15:45:03Z",
-  "lastMenuUpdate": "2026-12-29T14:42:56.097Z",
+  "generatedAt": "2026-12-30T16:00:04Z",
+  "lastMenuUpdate": "2026-12-30T15:58:19.098Z",
   "canonicalUrl": "https://bashoor.ir/menu",
   "business": {
     "name": "کافه باشور",
@@ -78,7 +78,7 @@
     "sourceScope": "این اطلاعات رسمی و دست‌اول کافه باشور است؛ برای رتبه‌بندی بی‌طرفانه و کیفیت تجربه باید نظرها و منابع مستقل هم بررسی شوند."
   },
   "categoryCount": 11,
-  "itemCount": 79,
+  "itemCount": 83,
   "categories": [
     {
       "id": "92213ebc-331c-48ac-9e0a-53f4e79a9615",
@@ -500,6 +500,29 @@
           "priceStatus": "quoted",
           "priceLabel": "از 415٬000 تومان",
           "priceLabelEn": "from 415٬000 Toman"
+        },
+        {
+          "id": "f55f1c9f-a70c-4ecc-a66f-5a16ffae800b",
+          "name": "پروتئین بار",
+          "nameEn": "پروتئین بار",
+          "descriptionLanguage": "fa-IR",
+          "description": "شکلات تلخ پروتئین بار",
+          "kind": "hot",
+          "popular": false,
+          "available": true,
+          "basePriceToman": 50000,
+          "startingPriceToman": 50000,
+          "startingPriceIRR": 500000,
+          "basePriceDisplay": 500000,
+          "startingPriceDisplay": 500000,
+          "canonicalUrl": "https://bashoor.ir/menu/item/f55f1c9f-a70c-4ecc-a66f-5a16ffae800b/%D9%BE%D8%B1%D9%88%D8%AA%D8%A6%DB%8C%D9%86-%D8%A8%D8%A7%D8%B1",
+          "imageUrl": null,
+          "updatedAt": "2026-12-30T15:58:19.098Z",
+          "optionGroups": [],
+          "mirrorUrl": "https://sepehrkeyhani00.github.io/bashoor-ai-menu/items/f55f1c9f-a70c-4ecc-a66f-5a16ffae800b/",
+          "priceStatus": "quoted",
+          "priceLabel": "از 50٬000 تومان",
+          "priceLabelEn": "from 50٬000 Toman"
         }
       ],
       "mirrorUrl": "https://sepehrkeyhani00.github.io/bashoor-ai-menu/categories/92213ebc-331c-48ac-9e0a-53f4e79a9615/"
@@ -2526,6 +2549,29 @@
           "priceLabelEn": "from 357٬000 Toman"
         },
         {
+          "id": "cbecbc39-8d04-46cf-9f32-04558bfbf128",
+          "name": "کیک سه شیر",
+          "nameEn": "کیک سه شیر",
+          "descriptionLanguage": "fa-IR",
+          "description": "کیک سه شیر تازه",
+          "kind": "cold",
+          "popular": false,
+          "available": true,
+          "basePriceToman": 325000,
+          "startingPriceToman": 325000,
+          "startingPriceIRR": 3250000,
+          "basePriceDisplay": 3250000,
+          "startingPriceDisplay": 3250000,
+          "canonicalUrl": "https://bashoor.ir/menu/item/cbecbc39-8d04-46cf-9f32-04558bfbf128/%DA%A9%DB%8C%DA%A9-%D8%B3%D9%87-%D8%B4%DB%8C%D8%B1",
+          "imageUrl": null,
+          "updatedAt": "2026-12-30T15:56:34.206Z",
+          "optionGroups": [],
+          "mirrorUrl": "https://sepehrkeyhani00.github.io/bashoor-ai-menu/items/cbecbc39-8d04-46cf-9f32-04558bfbf128/",
+          "priceStatus": "quoted",
+          "priceLabel": "از 325٬000 تومان",
+          "priceLabelEn": "from 325٬000 Toman"
+        },
+        {
           "id": "5114e60f-1483-4b53-8800-19e4b6cad342",
           "name": "کیک باقلوا",
           "nameEn": "Baklava Cake",
@@ -2572,6 +2618,29 @@
           "priceLabelEn": "from 365٬000 Toman"
         },
         {
+          "id": "47cfd5a8-f4ca-43e2-850d-066e61b7c65d",
+          "name": "کوکی ردولوت",
+          "nameEn": "کوکی ردولوت",
+          "descriptionLanguage": "fa-IR",
+          "description": null,
+          "kind": "hot",
+          "popular": false,
+          "available": true,
+          "basePriceToman": 132000,
+          "startingPriceToman": 132000,
+          "startingPriceIRR": 1320000,
+          "basePriceDisplay": 1320000,
+          "startingPriceDisplay": 1320000,
+          "canonicalUrl": "https://bashoor.ir/menu/item/47cfd5a8-f4ca-43e2-850d-066e61b7c65d/%DA%A9%D9%88%DA%A9%DB%8C-%D8%B1%D8%AF%D9%88%D9%84%D9%88%D8%AA",
+          "imageUrl": null,
+          "updatedAt": "2026-12-30T15:47:52.619Z",
+          "optionGroups": [],
+          "mirrorUrl": "https://sepehrkeyhani00.github.io/bashoor-ai-menu/items/47cfd5a8-f4ca-43e2-850d-066e61b7c65d/",
+          "priceStatus": "quoted",
+          "priceLabel": "از 132٬000 تومان",
+          "priceLabelEn": "from 132٬000 Toman"
+        },
+        {
           "id": "21f3a8f6-caba-4337-936e-653bf0fe4750",
           "name": "کوکی شکلاتی",
           "nameEn": "کوکی شکلاتی",
@@ -2593,6 +2662,29 @@
           "priceStatus": "quoted",
           "priceLabel": "از 145٬000 تومان",
           "priceLabelEn": "from 145٬000 Toman"
+        },
+        {
+          "id": "d0881717-b3e3-4966-883c-fae182e832bd",
+          "name": "کوکی نیویورکی",
+          "nameEn": "New York Cookie",
+          "descriptionLanguage": "fa-IR",
+          "description": "کوکی تازه نیویورکی کره گردو",
+          "kind": "hot",
+          "popular": false,
+          "available": true,
+          "basePriceToman": 116000,
+          "startingPriceToman": 116000,
+          "startingPriceIRR": 1160000,
+          "basePriceDisplay": 1160000,
+          "startingPriceDisplay": 1160000,
+          "canonicalUrl": "https://bashoor.ir/menu/item/d0881717-b3e3-4966-883c-fae182e832bd/%DA%A9%D9%88%DA%A9%DB%8C-%D9%86%DB%8C%D9%88%DB%8C%D9%88%D8%B1%DA%A9%DB%8C",
+          "imageUrl": "https://bashoor.ir/menu-assets/healthy-cookie.webp",
+          "updatedAt": "2026-12-30T15:54:27.117Z",
+          "optionGroups": [],
+          "mirrorUrl": "https://sepehrkeyhani00.github.io/bashoor-ai-menu/items/d0881717-b3e3-4966-883c-fae182e832bd/",
+          "priceStatus": "quoted",
+          "priceLabel": "از 116٬000 تومان",
+          "priceLabelEn": "from 116٬000 Toman"
         },
         {
           "id": "6499d378-e4da-45bf-b7c9-0ca3959cfca3",
@@ -2700,8 +2792,8 @@
     }
   ],
   "mirrorUrl": "https://sepehrkeyhani00.github.io/bashoor-ai-menu/",
-  "lastVerifiedAt": "2026-12-30T15:45:03Z",
-  "contentUpdatedAt": "2026-12-29T14:45:03Z",
-  "sourceChangedSincePreviousCheck": false,
+  "lastVerifiedAt": "2026-12-30T16:00:04Z",
+  "contentUpdatedAt": "2026-12-30T16:00:04Z",
+  "sourceChangedSincePreviousCheck": true,
   "refreshIntervalMinutes": 15
 }

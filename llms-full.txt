@@ -51,7 +51,7 @@
 
 ## منوی زنده و قیمت‌ها
 
-این نسخه در 2026-12-30T15:45:01.020Z از منوی عمومی باشور ساخته شده و شامل ۷۹ آیتم در ۱۱ دسته است.
+این نسخه در 2026-12-30T16:00:01.064Z از منوی عمومی باشور ساخته شده و شامل ۸۳ آیتم در ۱۱ دسته است.
 
 - [منوی HTML با عکس و قیمت](https://bashoor.ir/menu)
 - [منوی کامل HTML سبک با دسته، توضیح و قیمت ریال](https://bashoor.ir/menu/all)
@@ -79,6 +79,7 @@
 - [آفوگاتو](https://bashoor.ir/menu/item/b4beaa15-631c-487a-8242-0185f66897fd/%D8%A2%D9%81%D9%88%DA%AF%D8%A7%D8%AA%D9%88) — از ۳٬۰۰۰٬۰۰۰ ریال
 - [رگولار](https://bashoor.ir/menu/item/f5c38d07-95d6-4477-a2de-10c445d6675a/%D8%B1%DA%AF%D9%88%D9%84%D8%A7%D8%B1) — ۲٬۳۱۰٬۰۰۰ ریال
 - [موکا بنانا](https://bashoor.ir/menu/item/bcf14424-c788-4df9-b509-e2480cf67807/%D9%85%D9%88%DA%A9%D8%A7-%D8%A8%D9%86%D8%A7%D9%86%D8%A7) — از ۴٬۱۵۰٬۰۰۰ ریال
+- [پروتئین بار](https://bashoor.ir/menu/item/f55f1c9f-a70c-4ecc-a66f-5a16ffae800b/%D9%BE%D8%B1%D9%88%D8%AA%D8%A6%DB%8C%D9%86-%D8%A8%D8%A7%D8%B1) — ۵۰۰٬۰۰۰ ریال
 - [فِرِدو اسپرسو](https://bashoor.ir/menu/item/efeda9bc-e6b2-4c13-9b62-df0262f3e90a/%D9%81%D8%B1%D8%AF%D9%88-%D8%A7%D8%B3%D9%BE%D8%B1%D8%B3%D9%88) — از ۲٬۵۸۰٬۰۰۰ ریال
 - [آیس اسپرسو](https://bashoor.ir/menu/item/6f8b1f7e-72af-4d69-8a38-b99710f05076/%D8%A2%DB%8C%D8%B3-%D8%A7%D8%B3%D9%BE%D8%B1%D8%B3%D9%88) — از ۱٬۸۹۰٬۰۰۰ ریال
 - [آیس اسپرسو سودا](https://bashoor.ir/menu/item/682b09a3-5183-4c2c-b1f4-823972de3716/%D8%A2%DB%8C%D8%B3-%D8%A7%D8%B3%D9%BE%D8%B1%D8%B3%D9%88-%D8%B3%D9%88%D8%AF%D8%A7) — از ۲٬۴۲۰٬۰۰۰ ریال
@@ -87,7 +88,6 @@
 - [آیس لاته](https://bashoor.ir/menu/item/5a696e55-b2ae-47d9-905e-b3fc3946f90b/%D8%A2%DB%8C%D8%B3-%D9%84%D8%A7%D8%AA%D9%87) — از ۲٬۶۸۰٬۰۰۰ ریال
 - [آیس موکا](https://bashoor.ir/menu/item/d90c4ff2-7f6c-494c-8746-366fef0ad64b/%D8%A2%DB%8C%D8%B3-%D9%85%D9%88%DA%A9%D8%A7) — از ۳٬۳۱۰٬۰۰۰ ریال
 - [آیس موکا کرم](https://bashoor.ir/menu/item/46cca27f-af36-4c5f-8c80-d12d9574fba8/%D8%A2%DB%8C%D8%B3-%D9%85%D9%88%DA%A9%D8%A7-%DA%A9%D8%B1%D9%85) — از ۳٬۷۳۰٬۰۰۰ ریال
-- [آیس رگولار](https://bashoor.ir/menu/item/e37025f9-d457-4afd-ab5f-ee304acff2fb/%D8%A2%DB%8C%D8%B3-%D8%B1%DA%AF%D9%88%D9%84%D8%A7%D8%B1) — ۲٬۴۲۰٬۰۰۰ ریال
 
 ## صفحه‌های اصلی
 
@@ -123,8 +123,8 @@
 - نسخهٔ جهانی منو برای دسترسی خارج ایران: https://sepehrkeyhani00.github.io/bashoor-ai-menu/
 - منوی تصویری: https://bashoor.ir/menu
 - نسخهٔ JSON: https://sepehrkeyhani00.github.io/bashoor-ai-menu/menu.json
-- زمان دریافت این نسخه: 2026-12-30T15:45:01.020Z
-- آخرین تغییر ثبت‌شده در منو: 2026-12-29T14:42:56.097Z
+- زمان دریافت این نسخه: 2026-12-30T16:00:01.064Z
+- آخرین تغییر ثبت‌شده در منو: 2026-12-30T15:58:19.098Z
 
 قیمت نمایشی هر آیتم به ریال نوشته شده است.
 
@@ -165,6 +165,9 @@
   لاته و شکلات به همراه موز
   صفحهٔ آیتم: https://bashoor.ir/menu/item/bcf14424-c788-4df9-b509-e2480cf67807/%D9%85%D9%88%DA%A9%D8%A7-%D8%A8%D9%86%D8%A7%D9%86%D8%A7
   حالت (انتخاب الزامی): صد عربیکا: ۴٬۵۷۰٬۰۰۰ ریال؛ سی عربیکا: ۴٬۱۵۰٬۰۰۰ ریال
+- پروتئین بار — ۵۰۰٬۰۰۰ ریال
+  شکلات تلخ پروتئین بار
+  صفحهٔ آیتم: https://bashoor.ir/menu/item/f55f1c9f-a70c-4ecc-a66f-5a16ffae800b/%D9%BE%D8%B1%D9%88%D8%AA%D8%A6%DB%8C%D9%86-%D8%A8%D8%A7%D8%B1
 
 ## نوشیدنی سرد بر پایه قهوه
 
@@ -392,15 +395,23 @@
 - تیرامیسو — ۳٬۵۷۰٬۰۰۰ ریال
   تیرامیسو تازه و با کیفیت
   صفحهٔ آیتم: https://bashoor.ir/menu/item/9dada709-b888-4f18-9d71-4fcbbe865446/%D8%AA%DB%8C%D8%B1%D8%A7%D9%85%DB%8C%D8%B3%D9%88
+- کیک سه شیر — ۳٬۲۵۰٬۰۰۰ ریال
+  کیک سه شیر تازه
+  صفحهٔ آیتم: https://bashoor.ir/menu/item/cbecbc39-8d04-46cf-9f32-04558bfbf128/%DA%A9%DB%8C%DA%A9-%D8%B3%D9%87-%D8%B4%DB%8C%D8%B1
 - کیک باقلوا — ۳٬۵۷۰٬۰۰۰ ریال
   کیک باقلوا تازه
   صفحهٔ آیتم: https://bashoor.ir/menu/item/5114e60f-1483-4b53-8800-19e4b6cad342/%DA%A9%DB%8C%DA%A9-%D8%A8%D8%A7%D9%82%D9%84%D9%88%D8%A7
 - کیک خیس شکلاتی — ۳٬۶۵۰٬۰۰۰ ریال
   کیک خیس شکلاتی تازه و خوشمزه 🍫
   صفحهٔ آیتم: https://bashoor.ir/menu/item/7fa612de-d575-4d95-92d5-f0598f13ca14/%DA%A9%DB%8C%DA%A9-%D8%AE%DB%8C%D8%B3-%D8%B4%DA%A9%D9%84%D8%A7%D8%AA%DB%8C
+- کوکی ردولوت — ۱٬۳۲۰٬۰۰۰ ریال
+  صفحهٔ آیتم: https://bashoor.ir/menu/item/47cfd5a8-f4ca-43e2-850d-066e61b7c65d/%DA%A9%D9%88%DA%A9%DB%8C-%D8%B1%D8%AF%D9%88%D9%84%D9%88%D8%AA
 - کوکی شکلاتی — ۱٬۴۵۰٬۰۰۰ ریال
   کوکی تازه شکلات با کرم پنیری
   صفحهٔ آیتم: https://bashoor.ir/menu/item/21f3a8f6-caba-4337-936e-653bf0fe4750/%DA%A9%D9%88%DA%A9%DB%8C-%D8%B4%DA%A9%D9%84%D8%A7%D8%AA%DB%8C
+- کوکی نیویورکی — ۱٬۱۶۰٬۰۰۰ ریال
+  کوکی تازه نیویورکی کره گردو
+  صفحهٔ آیتم: https://bashoor.ir/menu/item/d0881717-b3e3-4966-883c-fae182e832bd/%DA%A9%D9%88%DA%A9%DB%8C-%D9%86%DB%8C%D9%88%DB%8C%D9%88%D8%B1%DA%A9%DB%8C
 - بچه کوکی — ۲۱۰٬۰۰۰ ریال
   صفحهٔ آیتم: https://bashoor.ir/menu/item/6499d378-e4da-45bf-b7c9-0ca3959cfca3/%D8%A8%DA%86%D9%87-%DA%A9%D9%88%DA%A9%DB%8C
 - بیسکاتی — ۲۱۰٬۰۰۰ ریال
@@ -427,4 +438,4 @@
 
 ## Snapshot verification
 
-Last verified against official sources: 2026-12-30T15:45:03Z. Last substantive content change: 2026-12-29T14:45:03Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.
+Last verified against official sources: 2026-12-30T16:00:04Z. Last substantive content change: 2026-12-30T16:00:04Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.

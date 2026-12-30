@@ -4,9 +4,9 @@
     <title>منوی زنده و قیمت‌های کافه باشور</title>
     <link>https://bashoor.ir/menu</link>
     <atom:link href="https://bashoor.ir/menu/feed.xml" rel="self" type="application/rss+xml" />
-    <description>کافه باشور در بلوار پیروزی مشهد؛ منوی رسمی شامل ۷۹ آیتم با قیمت روز.</description>
+    <description>کافه باشور در بلوار پیروزی مشهد؛ منوی رسمی شامل ۸۳ آیتم با قیمت روز.</description>
     <language>fa-IR</language>
-    <lastBuildDate>Wed, 30 Dec 2026 15:45:01 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 16:00:01 GMT</lastBuildDate>
     <generator>Bashoor live menu</generator>
     <copyright>کافه باشور</copyright>
     <georss:point>36.328593 59.4756429</georss:point>
@@ -81,6 +81,14 @@
       <category>نوشیدنی گرم بر پایه قهوه</category>
       <description>لاته و شکلات به همراه موز قیمت شروع: ۴٬۱۵۰٬۰۰۰ ریال. در منوی فعال موجود است.</description>
       <pubDate>Wed, 25 Nov 2026 14:22:55 GMT</pubDate>
+    </item>
+    <item>
+      <title>پروتئین بار — از ۵۰۰٬۰۰۰ ریال</title>
+      <link>https://bashoor.ir/menu/item/f55f1c9f-a70c-4ecc-a66f-5a16ffae800b/%D9%BE%D8%B1%D9%88%D8%AA%D8%A6%DB%8C%D9%86-%D8%A8%D8%A7%D8%B1</link>
+      <guid isPermaLink="true">https://bashoor.ir/menu/item/f55f1c9f-a70c-4ecc-a66f-5a16ffae800b/%D9%BE%D8%B1%D9%88%D8%AA%D8%A6%DB%8C%D9%86-%D8%A8%D8%A7%D8%B1</guid>
+      <category>نوشیدنی گرم بر پایه قهوه</category>
+      <description>شکلات تلخ پروتئین بار قیمت شروع: ۵۰۰٬۰۰۰ ریال. در منوی فعال موجود است.</description>
+      <pubDate>Wed, 30 Dec 2026 15:58:19 GMT</pubDate>
     </item>
     <item>
       <title>فِرِدو اسپرسو — از ۲٬۵۸۰٬۰۰۰ ریال</title>
@@ -587,6 +595,14 @@
       <pubDate>Tue, 29 Dec 2026 14:39:41 GMT</pubDate>
     </item>
     <item>
+      <title>کیک سه شیر — از ۳٬۲۵۰٬۰۰۰ ریال</title>
+      <link>https://bashoor.ir/menu/item/cbecbc39-8d04-46cf-9f32-04558bfbf128/%DA%A9%DB%8C%DA%A9-%D8%B3%D9%87-%D8%B4%DB%8C%D8%B1</link>
+      <guid isPermaLink="true">https://bashoor.ir/menu/item/cbecbc39-8d04-46cf-9f32-04558bfbf128/%DA%A9%DB%8C%DA%A9-%D8%B3%D9%87-%D8%B4%DB%8C%D8%B1</guid>
+      <category>بیکری</category>
+      <description>کیک سه شیر تازه قیمت شروع: ۳٬۲۵۰٬۰۰۰ ریال. در منوی فعال موجود است.</description>
+      <pubDate>Wed, 30 Dec 2026 15:56:34 GMT</pubDate>
+    </item>
+    <item>
       <title>کیک باقلوا — از ۳٬۵۷۰٬۰۰۰ ریال</title>
       <link>https://bashoor.ir/menu/item/5114e60f-1483-4b53-8800-19e4b6cad342/%DA%A9%DB%8C%DA%A9-%D8%A8%D8%A7%D9%82%D9%84%D9%88%D8%A7</link>
       <guid isPermaLink="true">https://bashoor.ir/menu/item/5114e60f-1483-4b53-8800-19e4b6cad342/%DA%A9%DB%8C%DA%A9-%D8%A8%D8%A7%D9%82%D9%84%D9%88%D8%A7</guid>
@@ -603,12 +619,28 @@
       <pubDate>Tue, 29 Dec 2026 14:42:56 GMT</pubDate>
     </item>
     <item>
+      <title>کوکی ردولوت — از ۱٬۳۲۰٬۰۰۰ ریال</title>
+      <link>https://bashoor.ir/menu/item/47cfd5a8-f4ca-43e2-850d-066e61b7c65d/%DA%A9%D9%88%DA%A9%DB%8C-%D8%B1%D8%AF%D9%88%D9%84%D9%88%D8%AA</link>
+      <guid isPermaLink="true">https://bashoor.ir/menu/item/47cfd5a8-f4ca-43e2-850d-066e61b7c65d/%DA%A9%D9%88%DA%A9%DB%8C-%D8%B1%D8%AF%D9%88%D9%84%D9%88%D8%AA</guid>
+      <category>بیکری</category>
+      <description>قیمت شروع: ۱٬۳۲۰٬۰۰۰ ریال. در منوی فعال موجود است.</description>
+      <pubDate>Wed, 30 Dec 2026 15:47:52 GMT</pubDate>
+    </item>
+    <item>
       <title>کوکی شکلاتی — از ۱٬۴۵۰٬۰۰۰ ریال</title>
       <link>https://bashoor.ir/menu/item/21f3a8f6-caba-4337-936e-653bf0fe4750/%DA%A9%D9%88%DA%A9%DB%8C-%D8%B4%DA%A9%D9%84%D8%A7%D8%AA%DB%8C</link>
       <guid isPermaLink="true">https://bashoor.ir/menu/item/21f3a8f6-caba-4337-936e-653bf0fe4750/%DA%A9%D9%88%DA%A9%DB%8C-%D8%B4%DA%A9%D9%84%D8%A7%D8%AA%DB%8C</guid>
       <category>بیکری</category>
       <description>کوکی تازه شکلات با کرم پنیری قیمت شروع: ۱٬۴۵۰٬۰۰۰ ریال. در منوی فعال موجود است.</description>
       <pubDate>Tue, 29 Dec 2026 14:41:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>کوکی نیویورکی — از ۱٬۱۶۰٬۰۰۰ ریال</title>
+      <link>https://bashoor.ir/menu/item/d0881717-b3e3-4966-883c-fae182e832bd/%DA%A9%D9%88%DA%A9%DB%8C-%D9%86%DB%8C%D9%88%DB%8C%D9%88%D8%B1%DA%A9%DB%8C</link>
+      <guid isPermaLink="true">https://bashoor.ir/menu/item/d0881717-b3e3-4966-883c-fae182e832bd/%DA%A9%D9%88%DA%A9%DB%8C-%D9%86%DB%8C%D9%88%DB%8C%D9%88%D8%B1%DA%A9%DB%8C</guid>
+      <category>بیکری</category>
+      <description>کوکی تازه نیویورکی کره گردو قیمت شروع: ۱٬۱۶۰٬۰۰۰ ریال. در منوی فعال موجود است.</description>
+      <pubDate>Wed, 30 Dec 2026 15:54:27 GMT</pubDate>
     </item>
     <item>
       <title>بچه کوکی — از ۲۱۰٬۰۰۰ ریال</title>
