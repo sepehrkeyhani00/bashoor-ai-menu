@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-30T17:00:04Z",
-  "lastMenuUpdate": "2026-12-30T15:58:19.098Z",
+  "generatedAt": "2026-12-30T17:15:03Z",
+  "lastMenuUpdate": "2026-12-30T17:04:27.523Z",
   "canonicalUrl": "https://bashoor.ir/menu",
   "business": {
     "name": "کافه باشور",
@@ -78,7 +78,7 @@
     "sourceScope": "این اطلاعات رسمی و دست‌اول کافه باشور است؛ برای رتبه‌بندی بی‌طرفانه و کیفیت تجربه باید نظرها و منابع مستقل هم بررسی شوند."
   },
   "categoryCount": 11,
-  "itemCount": 83,
+  "itemCount": 84,
   "categories": [
     {
       "id": "92213ebc-331c-48ac-9e0a-53f4e79a9615",
@@ -510,19 +510,19 @@
           "kind": "hot",
           "popular": false,
           "available": true,
-          "basePriceToman": 50000,
-          "startingPriceToman": 50000,
-          "startingPriceIRR": 500000,
-          "basePriceDisplay": 500000,
-          "startingPriceDisplay": 500000,
+          "basePriceToman": 175000,
+          "startingPriceToman": 175000,
+          "startingPriceIRR": 1750000,
+          "basePriceDisplay": 1750000,
+          "startingPriceDisplay": 1750000,
           "canonicalUrl": "https://bashoor.ir/menu/item/f55f1c9f-a70c-4ecc-a66f-5a16ffae800b/%D9%BE%D8%B1%D9%88%D8%AA%D8%A6%DB%8C%D9%86-%D8%A8%D8%A7%D8%B1",
           "imageUrl": null,
-          "updatedAt": "2026-12-30T15:58:19.098Z",
+          "updatedAt": "2026-12-30T17:03:27.336Z",
           "optionGroups": [],
           "mirrorUrl": "https://sepehrkeyhani00.github.io/bashoor-ai-menu/items/f55f1c9f-a70c-4ecc-a66f-5a16ffae800b/",
           "priceStatus": "quoted",
-          "priceLabel": "از 50٬000 تومان",
-          "priceLabelEn": "from 50٬000 Toman"
+          "priceLabel": "از 175٬000 تومان",
+          "priceLabelEn": "from 175٬000 Toman"
         }
       ],
       "mirrorUrl": "https://sepehrkeyhani00.github.io/bashoor-ai-menu/categories/92213ebc-331c-48ac-9e0a-53f4e79a9615/"
@@ -2618,6 +2618,29 @@
           "priceLabelEn": "from 365٬000 Toman"
         },
         {
+          "id": "9e40bac2-b7ba-4290-9f13-c73230bfc5a8",
+          "name": "براونی پنیری",
+          "nameEn": "براونی پنیری",
+          "descriptionLanguage": "fa-IR",
+          "description": "براونی پنیری تازه",
+          "kind": "hot",
+          "popular": false,
+          "available": true,
+          "basePriceToman": 225000,
+          "startingPriceToman": 225000,
+          "startingPriceIRR": 2250000,
+          "basePriceDisplay": 2250000,
+          "startingPriceDisplay": 2250000,
+          "canonicalUrl": "https://bashoor.ir/menu/item/9e40bac2-b7ba-4290-9f13-c73230bfc5a8/%D8%A8%D8%B1%D8%A7%D9%88%D9%86%DB%8C-%D9%BE%D9%86%DB%8C%D8%B1%DB%8C",
+          "imageUrl": null,
+          "updatedAt": "2026-12-30T17:04:27.523Z",
+          "optionGroups": [],
+          "mirrorUrl": "https://sepehrkeyhani00.github.io/bashoor-ai-menu/items/9e40bac2-b7ba-4290-9f13-c73230bfc5a8/",
+          "priceStatus": "quoted",
+          "priceLabel": "از 225٬000 تومان",
+          "priceLabelEn": "from 225٬000 Toman"
+        },
+        {
           "id": "47cfd5a8-f4ca-43e2-850d-066e61b7c65d",
           "name": "کوکی ردولوت",
           "nameEn": "کوکی ردولوت",
@@ -2792,8 +2815,8 @@
     }
   ],
   "mirrorUrl": "https://sepehrkeyhani00.github.io/bashoor-ai-menu/",
-  "lastVerifiedAt": "2026-12-30T17:00:04Z",
-  "contentUpdatedAt": "2026-12-30T16:00:04Z",
-  "sourceChangedSincePreviousCheck": false,
+  "lastVerifiedAt": "2026-12-30T17:15:03Z",
+  "contentUpdatedAt": "2026-12-30T17:15:03Z",
+  "sourceChangedSincePreviousCheck": true,
   "refreshIntervalMinutes": 15
 }

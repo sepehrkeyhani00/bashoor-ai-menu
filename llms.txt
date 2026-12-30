@@ -51,7 +51,7 @@
 
 ## منوی زنده و قیمت‌ها
 
-این نسخه در 2026-12-30T17:00:00.870Z از منوی عمومی باشور ساخته شده و شامل ۸۳ آیتم در ۱۱ دسته است.
+این نسخه در 2026-12-30T17:15:00.755Z از منوی عمومی باشور ساخته شده و شامل ۸۴ آیتم در ۱۱ دسته است.
 
 - [منوی HTML با عکس و قیمت](https://bashoor.ir/menu)
 - [منوی کامل HTML سبک با دسته، توضیح و قیمت ریال](https://bashoor.ir/menu/all)
@@ -79,7 +79,7 @@
 - [آفوگاتو](https://bashoor.ir/menu/item/b4beaa15-631c-487a-8242-0185f66897fd/%D8%A2%D9%81%D9%88%DA%AF%D8%A7%D8%AA%D9%88) — از ۳٬۰۰۰٬۰۰۰ ریال
 - [رگولار](https://bashoor.ir/menu/item/f5c38d07-95d6-4477-a2de-10c445d6675a/%D8%B1%DA%AF%D9%88%D9%84%D8%A7%D8%B1) — ۲٬۳۱۰٬۰۰۰ ریال
 - [موکا بنانا](https://bashoor.ir/menu/item/bcf14424-c788-4df9-b509-e2480cf67807/%D9%85%D9%88%DA%A9%D8%A7-%D8%A8%D9%86%D8%A7%D9%86%D8%A7) — از ۴٬۱۵۰٬۰۰۰ ریال
-- [پروتئین بار](https://bashoor.ir/menu/item/f55f1c9f-a70c-4ecc-a66f-5a16ffae800b/%D9%BE%D8%B1%D9%88%D8%AA%D8%A6%DB%8C%D9%86-%D8%A8%D8%A7%D8%B1) — ۵۰۰٬۰۰۰ ریال
+- [پروتئین بار](https://bashoor.ir/menu/item/f55f1c9f-a70c-4ecc-a66f-5a16ffae800b/%D9%BE%D8%B1%D9%88%D8%AA%D8%A6%DB%8C%D9%86-%D8%A8%D8%A7%D8%B1) — ۱٬۷۵۰٬۰۰۰ ریال
 - [فِرِدو اسپرسو](https://bashoor.ir/menu/item/efeda9bc-e6b2-4c13-9b62-df0262f3e90a/%D9%81%D8%B1%D8%AF%D9%88-%D8%A7%D8%B3%D9%BE%D8%B1%D8%B3%D9%88) — از ۲٬۵۸۰٬۰۰۰ ریال
 - [آیس اسپرسو](https://bashoor.ir/menu/item/6f8b1f7e-72af-4d69-8a38-b99710f05076/%D8%A2%DB%8C%D8%B3-%D8%A7%D8%B3%D9%BE%D8%B1%D8%B3%D9%88) — از ۱٬۸۹۰٬۰۰۰ ریال
 - [آیس اسپرسو سودا](https://bashoor.ir/menu/item/682b09a3-5183-4c2c-b1f4-823972de3716/%D8%A2%DB%8C%D8%B3-%D8%A7%D8%B3%D9%BE%D8%B1%D8%B3%D9%88-%D8%B3%D9%88%D8%AF%D8%A7) — از ۲٬۴۲۰٬۰۰۰ ریال
@@ -111,4 +111,4 @@
 
 ## Snapshot verification
 
-Last verified against official sources: 2026-12-30T17:00:04Z. Last substantive content change: 2026-12-30T16:00:04Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.
+Last verified against official sources: 2026-12-30T17:15:03Z. Last substantive content change: 2026-12-30T17:15:03Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.
