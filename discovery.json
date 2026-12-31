@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-31T01:00:19Z",
+  "generatedAt": "2026-12-31T01:15:03Z",
   "sourceType": "official first-party business data",
   "independentReview": false,
   "entityId": "https://bashoor.ir/#cafe",
@@ -214,8 +214,8 @@
       ]
     }
   ],
-  "lastVerifiedAt": "2026-12-31T01:00:19Z",
-  "contentUpdatedAt": "2026-12-31T01:00:19Z",
+  "lastVerifiedAt": "2026-12-31T01:15:03Z",
+  "contentUpdatedAt": "2026-12-31T01:15:03Z",
   "sourceChangedSincePreviousCheck": true,
   "refreshIntervalMinutes": 15
 }
