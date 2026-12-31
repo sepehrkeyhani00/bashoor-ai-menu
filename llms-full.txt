@@ -51,7 +51,7 @@
 
 ## منوی زنده و قیمت‌ها
 
-این نسخه در 2026-12-31T10:30:01.087Z از منوی عمومی باشور ساخته شده و شامل ۸۴ آیتم در ۱۱ دسته است.
+این نسخه در 2026-12-31T10:45:01.104Z از منوی عمومی باشور ساخته شده و شامل ۸۴ آیتم در ۱۱ دسته است.
 
 - [منوی HTML با عکس و قیمت](https://bashoor.ir/menu)
 - [منوی کامل HTML سبک با دسته، توضیح و قیمت ریال](https://bashoor.ir/menu/all)
@@ -123,7 +123,7 @@
 - نسخهٔ جهانی منو برای دسترسی خارج ایران: https://sepehrkeyhani00.github.io/bashoor-ai-menu/
 - منوی تصویری: https://bashoor.ir/menu
 - نسخهٔ JSON: https://sepehrkeyhani00.github.io/bashoor-ai-menu/menu.json
-- زمان دریافت این نسخه: 2026-12-31T10:30:01.087Z
+- زمان دریافت این نسخه: 2026-12-31T10:45:01.104Z
 - آخرین تغییر ثبت‌شده در منو: 2026-12-30T17:04:27.523Z
 
 قیمت نمایشی هر آیتم به ریال نوشته شده است.
@@ -138,7 +138,7 @@
   اسپرسو به همراه آب داغ
   صفحهٔ آیتم: https://bashoor.ir/menu/item/cb25eb0b-5187-4081-9f03-37f5939cf476/%D8%A7%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%D9%86%D9%88
   درصد عربیکا (انتخاب الزامی): صد عربیکا: ۲٬۳۱۰٬۰۰۰ ریال؛ سی عربیکا: ۱٬۸۹۰٬۰۰۰ ریال
-- لاته — از ۲٬۶۸۰٬۰۰۰ ریال — پرفروش
+- لاته — از ۲٬۶۸۰٬۰۰۰ ریال
   اسپرسو به همراه شیر گرم
   صفحهٔ آیتم: https://bashoor.ir/menu/item/ea645fcc-c151-4b00-9fff-474a8b967157/%D9%84%D8%A7%D8%AA%D9%87
   درصد عربیکا (انتخاب الزامی): صد عربیکا: ۳٬۱۰۰٬۰۰۰ ریال؛ سی عربیکا: ۲٬۶۸۰٬۰۰۰ ریال
@@ -409,7 +409,7 @@
   صفحهٔ آیتم: https://bashoor.ir/menu/item/9e40bac2-b7ba-4290-9f13-c73230bfc5a8/%D8%A8%D8%B1%D8%A7%D9%88%D9%86%DB%8C-%D9%BE%D9%86%DB%8C%D8%B1%DB%8C
 - کوکی ردولوت — ۱٬۳۲۰٬۰۰۰ ریال
   صفحهٔ آیتم: https://bashoor.ir/menu/item/47cfd5a8-f4ca-43e2-850d-066e61b7c65d/%DA%A9%D9%88%DA%A9%DB%8C-%D8%B1%D8%AF%D9%88%D9%84%D9%88%D8%AA
-- کوکی شکلاتی — ۱٬۴۵۰٬۰۰۰ ریال
+- کوکی شکلاتی — ۱٬۴۵۰٬۰۰۰ ریال — پرفروش
   کوکی تازه شکلات با کرم پنیری
   صفحهٔ آیتم: https://bashoor.ir/menu/item/21f3a8f6-caba-4337-936e-653bf0fe4750/%DA%A9%D9%88%DA%A9%DB%8C-%D8%B4%DA%A9%D9%84%D8%A7%D8%AA%DB%8C
 - کوکی نیویورکی — ۱٬۱۶۰٬۰۰۰ ریال
@@ -441,4 +441,4 @@
 
 ## Snapshot verification
 
-Last verified against official sources: 2026-12-31T10:30:04Z. Last substantive content change: 2026-12-31T01:15:03Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.
+Last verified against official sources: 2026-12-31T10:45:03Z. Last substantive content change: 2026-12-31T10:45:03Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.

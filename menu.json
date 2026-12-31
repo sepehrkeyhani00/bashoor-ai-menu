@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-31T10:30:04Z",
+  "generatedAt": "2026-12-31T10:45:03Z",
   "lastMenuUpdate": "2026-12-30T17:04:27.523Z",
   "canonicalUrl": "https://bashoor.ir/menu",
   "business": {
@@ -191,7 +191,7 @@
           "descriptionLanguage": "fa-IR",
           "description": "اسپرسو به همراه شیر گرم",
           "kind": "hot",
-          "popular": true,
+          "popular": false,
           "available": true,
           "basePriceToman": 268000,
           "startingPriceToman": 268000,
@@ -2670,7 +2670,7 @@
           "descriptionLanguage": "fa-IR",
           "description": "کوکی تازه شکلات با کرم پنیری",
           "kind": "hot",
-          "popular": false,
+          "popular": true,
           "available": true,
           "basePriceToman": 145000,
           "startingPriceToman": 145000,
@@ -2815,8 +2815,8 @@
     }
   ],
   "mirrorUrl": "https://sepehrkeyhani00.github.io/bashoor-ai-menu/",
-  "lastVerifiedAt": "2026-12-31T10:30:04Z",
-  "contentUpdatedAt": "2026-12-31T01:15:03Z",
-  "sourceChangedSincePreviousCheck": false,
+  "lastVerifiedAt": "2026-12-31T10:45:03Z",
+  "contentUpdatedAt": "2026-12-31T10:45:03Z",
+  "sourceChangedSincePreviousCheck": true,
   "refreshIntervalMinutes": 15
 }
