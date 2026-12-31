@@ -43,4 +43,4 @@
 
 ## Snapshot verification
 
-Last verified against official sources: 2026-12-31T03:00:09Z. Last substantive content change: 2026-12-31T01:15:03Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.
+Last verified against official sources: 2026-12-31T03:15:08Z. Last substantive content change: 2026-12-31T01:15:03Z. Sources are checked every 15 minutes. A verification timestamp does not mean prices changed.
