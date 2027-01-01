@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2027-01-01T19:15:04Z",
+  "generatedAt": "2027-01-01T19:30:05Z",
   "lastMenuUpdate": "2026-12-30T17:04:27.523Z",
   "canonicalUrl": "https://bashoor.ir/menu",
   "business": {
@@ -2815,7 +2815,7 @@
     }
   ],
   "mirrorUrl": "https://sepehrkeyhani00.github.io/bashoor-ai-menu/",
-  "lastVerifiedAt": "2027-01-01T19:15:04Z",
+  "lastVerifiedAt": "2027-01-01T19:30:05Z",
   "contentUpdatedAt": "2026-12-31T10:45:03Z",
   "sourceChangedSincePreviousCheck": false,
   "refreshIntervalMinutes": 15
