@@ -155,6 +155,7 @@
         "@id": "https://bashoor.ir/#cafe"
       },
       "url": "https://sepehrkeyhani00.github.io/bashoor-ai-menu/",
+      "dateModified": "2026-12-30T17:04:27.523Z",
       "variableMeasured": [
         "نام آیتم",
         "دسته‌بندی",
@@ -197,7 +198,8 @@
           "latitude": 36.328593,
           "longitude": 59.4756429
         }
-      }
+      },
+      "size": "84 menu items in 11 categories"
     }
   ]
 }
